@@ -1,0 +1,12 @@
+{
+  "values": {
+    "tuner.illustration": "hero-scene",
+    "tuner.theme": "dark",
+    "timing.step": 700,
+    "timing.stagger": 140,
+    "timing.rise": 14,
+    "timing.arc": 1000,
+    "appearance.background": "#0B0D12"
+  },
+  "timeline": { "currentTimeSeconds": 4, "durationSeconds": 5, "playing": false }
+}

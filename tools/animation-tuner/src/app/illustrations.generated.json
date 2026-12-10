@@ -1,0 +1,664 @@
+{
+ "defaults": {
+  "step": 700,
+  "stagger": 140,
+  "rise": 14,
+  "arc": 1000
+ },
+ "illustrations": [
+  {
+   "name": "hero-scene",
+   "alt": "Isometric blueprint of the whole model: shared foundation, SuperApps, Workbench tools with one promoted, and the edge tower",
+   "width": 616,
+   "height": 469,
+   "overrides": {},
+   "lastStep": 14,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,287.4 306.4,457.4 306.4,437.0 12.0,267.0\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"600.9,287.4 306.4,457.4 306.4,437.0 600.9,267.0\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"306.4,97.0 600.9,267.0 306.4,437.0 12.0,267.0\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"335.9\" y1=\"114.0\" x2=\"41.4\" y2=\"284.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"277.0\" y1=\"114.0\" x2=\"571.4\" y2=\"284.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"365.3\" y1=\"131.0\" x2=\"70.9\" y2=\"301.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"247.6\" y1=\"131.0\" x2=\"542.0\" y2=\"301.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"394.8\" y1=\"148.0\" x2=\"100.3\" y2=\"318.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"218.1\" y1=\"148.0\" x2=\"512.5\" y2=\"318.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"424.2\" y1=\"165.0\" x2=\"129.8\" y2=\"335.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"188.7\" y1=\"165.0\" x2=\"483.1\" y2=\"335.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"453.7\" y1=\"182.0\" x2=\"159.2\" y2=\"352.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"159.2\" y1=\"182.0\" x2=\"453.7\" y2=\"352.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"483.1\" y1=\"199.0\" x2=\"188.7\" y2=\"369.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"129.8\" y1=\"199.0\" x2=\"424.2\" y2=\"369.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"512.5\" y1=\"216.0\" x2=\"218.1\" y2=\"386.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"100.3\" y1=\"216.0\" x2=\"394.8\" y2=\"386.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"542.0\" y1=\"233.0\" x2=\"247.6\" y2=\"403.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"70.9\" y1=\"233.0\" x2=\"365.3\" y2=\"403.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"571.4\" y1=\"250.0\" x2=\"277.0\" y2=\"420.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"41.4\" y1=\"250.0\" x2=\"335.9\" y2=\"420.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"47.3,267.0 200.4,355.4 200.4,267.0 47.3,178.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"459.5,205.8 200.4,355.4 200.4,267.0 459.5,117.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"306.4,29.0 459.5,117.4 200.4,267.0 47.3,178.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"306.4,49.4 424.2,117.4 353.6,158.2 235.8,90.2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"224.0,97.0 341.8,165.0 271.1,205.8 153.3,137.8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"141.6,144.6 259.3,212.6 194.6,250.0 76.8,182.0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 14,
+     "markup": "<ellipse cx=\"524.3\" cy=\"263.6\" rx=\"80\" ry=\"40\" fill=\"rgba(245,247,255,0.16)\"/><polygon points=\"500.8,263.6 524.3,277.2 524.3,93.6 500.8,80.0\" fill=\"#EEF1F8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"547.9,263.6 524.3,277.2 524.3,93.6 547.9,80.0\" fill=\"#C9D0DE\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"524.3,66.4 547.9,80.0 524.3,93.6 500.8,80.0\" fill=\"#FFFFFF\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><line x1=\"524.3\" y1=\"12.0\" x2=\"547.9\" y2=\"25.6\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"547.9\" y1=\"25.6\" x2=\"524.3\" y2=\"39.2\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"524.3\" y1=\"39.2\" x2=\"500.8\" y2=\"25.6\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"500.8\" y1=\"25.6\" x2=\"524.3\" y2=\"12.0\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"500.8\" y1=\"80.0\" x2=\"500.8\" y2=\"25.6\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"524.3\" y1=\"93.6\" x2=\"524.3\" y2=\"39.2\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"547.9\" y1=\"80.0\" x2=\"547.9\" y2=\"25.6\" stroke=\"rgba(245,247,255,0.6)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"356.5,289.1 385.9,306.1 385.9,272.1 356.5,255.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"415.4,289.1 385.9,306.1 385.9,272.1 415.4,255.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"385.9,238.1 415.4,255.1 385.9,272.1 356.5,255.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 6,
+     "markup": "<polygon points=\"315.3,312.9 344.7,329.9 344.7,278.9 315.3,261.9\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"374.2,312.9 344.7,329.9 344.7,278.9 374.2,261.9\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"344.7,244.9 374.2,261.9 344.7,278.9 315.3,261.9\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 7,
+     "markup": "<polygon points=\"397.7,312.9 427.2,329.9 427.2,282.3 397.7,265.3\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"456.6,312.9 427.2,329.9 427.2,282.3 456.6,265.3\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"427.2,248.3 456.6,265.3 427.2,282.3 397.7,265.3\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 8,
+     "markup": "<polygon points=\"274.1,336.7 303.5,353.7 303.5,326.5 274.1,309.5\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"332.9,336.7 303.5,353.7 303.5,326.5 332.9,309.5\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"303.5,292.5 332.9,309.5 303.5,326.5 274.1,309.5\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 9,
+     "markup": "<polygon points=\"356.5,336.7 385.9,353.7 385.9,323.1 356.5,306.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"415.4,336.7 385.9,353.7 385.9,323.1 415.4,306.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"385.9,289.1 415.4,306.1 385.9,323.1 356.5,306.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 10,
+     "markup": "<polygon points=\"232.8,360.5 262.3,377.5 262.3,336.7 232.8,319.7\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"291.7,360.5 262.3,377.5 262.3,336.7 291.7,319.7\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"262.3,302.7 291.7,319.7 262.3,336.7 232.8,319.7\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 11,
+     "markup": "<polygon points=\"315.3,360.5 344.7,377.5 344.7,340.1 315.3,323.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"374.2,360.5 344.7,377.5 344.7,340.1 374.2,323.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"344.7,306.1 374.2,323.1 344.7,340.1 315.3,323.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 12,
+     "markup": "<polygon points=\"274.1,384.3 303.5,401.3 303.5,346.9 274.1,329.9\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"332.9,384.3 303.5,401.3 303.5,346.9 332.9,329.9\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"303.5,312.9 332.9,329.9 303.5,346.9 274.1,329.9\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": "arc",
+     "markup": "<path d=\"M385.9 255.1 Q337.4 105.2 288.8 169.2\" fill=\"none\" stroke=\"#C4B5FD\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><polygon points=\"280.8,155.2 288.8,171.2 296.8,155.2\" fill=\"#C4B5FD\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,287.4 306.4,457.4 306.4,437.0 12.0,267.0\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"600.9,287.4 306.4,457.4 306.4,437.0 600.9,267.0\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"306.4,97.0 600.9,267.0 306.4,437.0 12.0,267.0\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"335.9\" y1=\"114.0\" x2=\"41.4\" y2=\"284.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"277.0\" y1=\"114.0\" x2=\"571.4\" y2=\"284.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"365.3\" y1=\"131.0\" x2=\"70.9\" y2=\"301.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"247.6\" y1=\"131.0\" x2=\"542.0\" y2=\"301.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"394.8\" y1=\"148.0\" x2=\"100.3\" y2=\"318.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"218.1\" y1=\"148.0\" x2=\"512.5\" y2=\"318.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"424.2\" y1=\"165.0\" x2=\"129.8\" y2=\"335.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"188.7\" y1=\"165.0\" x2=\"483.1\" y2=\"335.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"453.7\" y1=\"182.0\" x2=\"159.2\" y2=\"352.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"159.2\" y1=\"182.0\" x2=\"453.7\" y2=\"352.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"483.1\" y1=\"199.0\" x2=\"188.7\" y2=\"369.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"129.8\" y1=\"199.0\" x2=\"424.2\" y2=\"369.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"512.5\" y1=\"216.0\" x2=\"218.1\" y2=\"386.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"100.3\" y1=\"216.0\" x2=\"394.8\" y2=\"386.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"542.0\" y1=\"233.0\" x2=\"247.6\" y2=\"403.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"70.9\" y1=\"233.0\" x2=\"365.3\" y2=\"403.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"571.4\" y1=\"250.0\" x2=\"277.0\" y2=\"420.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"41.4\" y1=\"250.0\" x2=\"335.9\" y2=\"420.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"47.3,267.0 200.4,355.4 200.4,267.0 47.3,178.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"459.5,205.8 200.4,355.4 200.4,267.0 459.5,117.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"306.4,29.0 459.5,117.4 200.4,267.0 47.3,178.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"306.4,49.4 424.2,117.4 353.6,158.2 235.8,90.2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"224.0,97.0 341.8,165.0 271.1,205.8 153.3,137.8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"141.6,144.6 259.3,212.6 194.6,250.0 76.8,182.0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 14,
+     "markup": "<ellipse cx=\"524.3\" cy=\"263.6\" rx=\"80\" ry=\"40\" fill=\"rgba(15,20,32,0.1)\"/><polygon points=\"500.8,263.6 524.3,277.2 524.3,93.6 500.8,80.0\" fill=\"#2A3142\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"547.9,263.6 524.3,277.2 524.3,93.6 547.9,80.0\" fill=\"#1B2130\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"524.3,66.4 547.9,80.0 524.3,93.6 500.8,80.0\" fill=\"#4A5368\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><line x1=\"524.3\" y1=\"12.0\" x2=\"547.9\" y2=\"25.6\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"547.9\" y1=\"25.6\" x2=\"524.3\" y2=\"39.2\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"524.3\" y1=\"39.2\" x2=\"500.8\" y2=\"25.6\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"500.8\" y1=\"25.6\" x2=\"524.3\" y2=\"12.0\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"500.8\" y1=\"80.0\" x2=\"500.8\" y2=\"25.6\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"524.3\" y1=\"93.6\" x2=\"524.3\" y2=\"39.2\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"547.9\" y1=\"80.0\" x2=\"547.9\" y2=\"25.6\" stroke=\"rgba(15,20,32,0.36)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"356.5,289.1 385.9,306.1 385.9,272.1 356.5,255.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"415.4,289.1 385.9,306.1 385.9,272.1 415.4,255.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"385.9,238.1 415.4,255.1 385.9,272.1 356.5,255.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 6,
+     "markup": "<polygon points=\"315.3,312.9 344.7,329.9 344.7,278.9 315.3,261.9\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"374.2,312.9 344.7,329.9 344.7,278.9 374.2,261.9\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"344.7,244.9 374.2,261.9 344.7,278.9 315.3,261.9\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 7,
+     "markup": "<polygon points=\"397.7,312.9 427.2,329.9 427.2,282.3 397.7,265.3\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"456.6,312.9 427.2,329.9 427.2,282.3 456.6,265.3\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"427.2,248.3 456.6,265.3 427.2,282.3 397.7,265.3\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 8,
+     "markup": "<polygon points=\"274.1,336.7 303.5,353.7 303.5,326.5 274.1,309.5\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"332.9,336.7 303.5,353.7 303.5,326.5 332.9,309.5\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"303.5,292.5 332.9,309.5 303.5,326.5 274.1,309.5\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 9,
+     "markup": "<polygon points=\"356.5,336.7 385.9,353.7 385.9,323.1 356.5,306.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"415.4,336.7 385.9,353.7 385.9,323.1 415.4,306.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"385.9,289.1 415.4,306.1 385.9,323.1 356.5,306.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 10,
+     "markup": "<polygon points=\"232.8,360.5 262.3,377.5 262.3,336.7 232.8,319.7\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"291.7,360.5 262.3,377.5 262.3,336.7 291.7,319.7\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"262.3,302.7 291.7,319.7 262.3,336.7 232.8,319.7\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 11,
+     "markup": "<polygon points=\"315.3,360.5 344.7,377.5 344.7,340.1 315.3,323.1\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"374.2,360.5 344.7,377.5 344.7,340.1 374.2,323.1\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"344.7,306.1 374.2,323.1 344.7,340.1 315.3,323.1\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 12,
+     "markup": "<polygon points=\"274.1,384.3 303.5,401.3 303.5,346.9 274.1,329.9\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"332.9,384.3 303.5,401.3 303.5,346.9 332.9,329.9\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"303.5,312.9 332.9,329.9 303.5,346.9 274.1,329.9\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": "arc",
+     "markup": "<path d=\"M385.9 255.1 Q337.4 105.2 288.8 169.2\" fill=\"none\" stroke=\"#8B6FE8\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><polygon points=\"280.8,155.2 288.8,171.2 296.8,155.2\" fill=\"#8B6FE8\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-mission-engineering",
+   "alt": "A mission thread of capabilities leading to an outcome",
+   "width": 157,
+   "height": 110,
+   "overrides": {},
+   "lastStep": 4,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,33.6 122.8,97.6 122.8,94.4 12.0,30.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/><polygon points=\"145.0,84.8 122.8,97.6 122.8,94.4 145.0,81.6\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/><polygon points=\"34.2,17.6 145.0,81.6 122.8,94.4 12.0,30.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"21.7,31.2 35.6,39.2 35.6,28.0 21.7,20.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"49.4,31.2 35.6,39.2 35.6,28.0 49.4,20.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"35.6,12.0 49.4,20.0 35.6,28.0 21.7,20.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"49.4,47.2 63.3,55.2 63.3,39.2 49.4,31.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"77.1,47.2 63.3,55.2 63.3,39.2 77.1,31.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"63.3,23.2 77.1,31.2 63.3,39.2 49.4,31.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"77.1,63.2 91.0,71.2 91.0,50.4 77.1,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,63.2 91.0,71.2 91.0,50.4 104.8,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"91.0,34.4 104.8,42.4 91.0,50.4 77.1,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"106.9,79.6 119.4,86.8 119.4,42.0 106.9,34.8\" fill=\"#EEF1F8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"131.9,79.6 119.4,86.8 119.4,42.0 131.9,34.8\" fill=\"#C9D0DE\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"119.4,27.6 131.9,34.8 119.4,42.0 106.9,34.8\" fill=\"#FFFFFF\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,33.6 122.8,97.6 122.8,94.4 12.0,30.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/><polygon points=\"145.0,84.8 122.8,97.6 122.8,94.4 145.0,81.6\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/><polygon points=\"34.2,17.6 145.0,81.6 122.8,94.4 12.0,30.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"21.7,31.2 35.6,39.2 35.6,28.0 21.7,20.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"49.4,31.2 35.6,39.2 35.6,28.0 49.4,20.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"35.6,12.0 49.4,20.0 35.6,28.0 21.7,20.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"49.4,47.2 63.3,55.2 63.3,39.2 49.4,31.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"77.1,47.2 63.3,55.2 63.3,39.2 77.1,31.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"63.3,23.2 77.1,31.2 63.3,39.2 49.4,31.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"77.1,63.2 91.0,71.2 91.0,50.4 77.1,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,63.2 91.0,71.2 91.0,50.4 104.8,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"91.0,34.4 104.8,42.4 91.0,50.4 77.1,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"106.9,79.6 119.4,86.8 119.4,42.0 106.9,34.8\" fill=\"#2A3142\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"131.9,79.6 119.4,86.8 119.4,42.0 131.9,34.8\" fill=\"#1B2130\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"119.4,27.6 131.9,34.8 119.4,42.0 106.9,34.8\" fill=\"#4A5368\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-80-15-5",
+   "alt": "SuperApps, Workbench tools and the edge on one foundation",
+   "width": 190,
+   "height": 146,
+   "overrides": {},
+   "lastStep": 4,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,85.6 95.1,133.6 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,85.6 95.1,133.6 95.1,127.2 178.3,79.2\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,31.2 178.3,79.2 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"39.2\" x2=\"25.9\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"39.2\" x2=\"164.4\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"47.2\" x2=\"39.7\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"47.2\" x2=\"150.6\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"55.2\" x2=\"53.6\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"55.2\" x2=\"136.7\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"63.2\" x2=\"67.4\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"63.2\" x2=\"122.8\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"71.2\" x2=\"81.3\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"71.2\" x2=\"109.0\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"23.1,79.2 70.2,106.4 70.2,80.8 23.1,53.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"142.2,64.8 70.2,106.4 70.2,80.8 142.2,39.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 142.2,39.2 70.2,80.8 23.1,53.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"103.4,93.6 117.3,101.6 117.3,87.2 103.4,79.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"131.2,93.6 117.3,101.6 117.3,87.2 131.2,79.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"117.3,71.2 131.2,79.2 117.3,87.2 103.4,79.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"81.3,106.4 95.1,114.4 95.1,104.8 81.3,96.8\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"109.0,106.4 95.1,114.4 95.1,104.8 109.0,96.8\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,88.8 109.0,96.8 95.1,104.8 81.3,96.8\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"138.1,78.4 149.2,84.8 149.2,36.8 138.1,30.4\" fill=\"#EEF1F8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"160.3,78.4 149.2,84.8 149.2,36.8 160.3,30.4\" fill=\"#C9D0DE\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"149.2,24.0 160.3,30.4 149.2,36.8 138.1,30.4\" fill=\"#FFFFFF\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,85.6 95.1,133.6 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,85.6 95.1,133.6 95.1,127.2 178.3,79.2\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,31.2 178.3,79.2 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"39.2\" x2=\"25.9\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"39.2\" x2=\"164.4\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"47.2\" x2=\"39.7\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"47.2\" x2=\"150.6\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"55.2\" x2=\"53.6\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"55.2\" x2=\"136.7\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"63.2\" x2=\"67.4\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"63.2\" x2=\"122.8\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"71.2\" x2=\"81.3\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"71.2\" x2=\"109.0\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"23.1,79.2 70.2,106.4 70.2,80.8 23.1,53.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"142.2,64.8 70.2,106.4 70.2,80.8 142.2,39.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 142.2,39.2 70.2,80.8 23.1,53.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"103.4,93.6 117.3,101.6 117.3,87.2 103.4,79.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"131.2,93.6 117.3,101.6 117.3,87.2 131.2,79.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"117.3,71.2 131.2,79.2 117.3,87.2 103.4,79.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"81.3,106.4 95.1,114.4 95.1,104.8 81.3,96.8\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"109.0,106.4 95.1,114.4 95.1,104.8 109.0,96.8\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,88.8 109.0,96.8 95.1,104.8 81.3,96.8\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"138.1,78.4 149.2,84.8 149.2,36.8 138.1,30.4\" fill=\"#2A3142\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"160.3,78.4 149.2,84.8 149.2,36.8 160.3,30.4\" fill=\"#1B2130\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/><polygon points=\"149.2,24.0 160.3,30.4 149.2,36.8 138.1,30.4\" fill=\"#4A5368\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-superapps",
+   "alt": "A SuperApp holding four capability modules",
+   "width": 190,
+   "height": 146,
+   "overrides": {},
+   "lastStep": 1,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,85.6 95.1,133.6 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,85.6 95.1,133.6 95.1,127.2 178.3,79.2\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,31.2 178.3,79.2 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"39.2\" x2=\"25.9\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"39.2\" x2=\"164.4\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"47.2\" x2=\"39.7\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"47.2\" x2=\"150.6\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"55.2\" x2=\"53.6\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"55.2\" x2=\"136.7\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"63.2\" x2=\"67.4\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"63.2\" x2=\"122.8\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"71.2\" x2=\"81.3\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"71.2\" x2=\"109.0\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"28.6,79.2 95.1,117.6 95.1,88.8 28.6,50.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"161.6,79.2 95.1,117.6 95.1,88.8 161.6,50.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 161.6,50.4 95.1,88.8 28.6,50.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,18.4 120.1,32.8 95.1,47.2 70.2,32.8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"124.2,35.2 149.2,49.6 124.2,64.0 99.3,49.6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"66.0,35.2 91.0,49.6 66.0,64.0 41.1,49.6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 120.1,66.4 95.1,80.8 70.2,66.4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,85.6 95.1,133.6 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,85.6 95.1,133.6 95.1,127.2 178.3,79.2\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,31.2 178.3,79.2 95.1,127.2 12.0,79.2\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"39.2\" x2=\"25.9\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"39.2\" x2=\"164.4\" y2=\"87.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"47.2\" x2=\"39.7\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"47.2\" x2=\"150.6\" y2=\"95.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"55.2\" x2=\"53.6\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"55.2\" x2=\"136.7\" y2=\"103.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"63.2\" x2=\"67.4\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"63.2\" x2=\"122.8\" y2=\"111.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"71.2\" x2=\"81.3\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"71.2\" x2=\"109.0\" y2=\"119.2\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"28.6,79.2 95.1,117.6 95.1,88.8 28.6,50.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"161.6,79.2 95.1,117.6 95.1,88.8 161.6,50.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 161.6,50.4 95.1,88.8 28.6,50.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,18.4 120.1,32.8 95.1,47.2 70.2,32.8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"124.2,35.2 149.2,49.6 124.2,64.0 99.3,49.6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"66.0,35.2 91.0,49.6 66.0,64.0 41.1,49.6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 120.1,66.4 95.1,80.8 70.2,66.4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.7)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-mach",
+   "alt": "Composable capability platforms on a shared foundation",
+   "width": 190,
+   "height": 141,
+   "overrides": {},
+   "lastStep": 4,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,80.8 95.1,128.8 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,80.8 95.1,128.8 95.1,122.4 178.3,74.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,26.4 178.3,74.4 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"34.4\" x2=\"25.9\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"34.4\" x2=\"164.4\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"42.4\" x2=\"39.7\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"42.4\" x2=\"150.6\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"50.4\" x2=\"53.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"50.4\" x2=\"136.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"58.4\" x2=\"67.4\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"58.4\" x2=\"122.8\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"66.4\" x2=\"81.3\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"66.4\" x2=\"109.0\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"63.3,52.8 95.1,71.2 95.1,48.8 63.3,30.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,52.8 95.1,71.2 95.1,48.8 127.0,30.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 127.0,30.4 95.1,48.8 63.3,30.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"100.7,74.4 132.5,92.8 132.5,60.8 100.7,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"164.4,74.4 132.5,92.8 132.5,60.8 164.4,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"132.5,24.0 164.4,42.4 132.5,60.8 100.7,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"25.9,74.4 57.7,92.8 57.7,76.8 25.9,58.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"89.6,74.4 57.7,92.8 57.7,76.8 89.6,58.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"57.7,40.0 89.6,58.4 57.7,76.8 25.9,58.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"63.3,96.0 95.1,114.4 95.1,88.8 63.3,70.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,96.0 95.1,114.4 95.1,88.8 127.0,70.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 127.0,70.4 95.1,88.8 63.3,70.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,80.8 95.1,128.8 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,80.8 95.1,128.8 95.1,122.4 178.3,74.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,26.4 178.3,74.4 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"34.4\" x2=\"25.9\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"34.4\" x2=\"164.4\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"42.4\" x2=\"39.7\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"42.4\" x2=\"150.6\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"50.4\" x2=\"53.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"50.4\" x2=\"136.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"58.4\" x2=\"67.4\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"58.4\" x2=\"122.8\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"66.4\" x2=\"81.3\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"66.4\" x2=\"109.0\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"63.3,52.8 95.1,71.2 95.1,48.8 63.3,30.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,52.8 95.1,71.2 95.1,48.8 127.0,30.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 127.0,30.4 95.1,48.8 63.3,30.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"100.7,74.4 132.5,92.8 132.5,60.8 100.7,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"164.4,74.4 132.5,92.8 132.5,60.8 164.4,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"132.5,24.0 164.4,42.4 132.5,60.8 100.7,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"25.9,74.4 57.7,92.8 57.7,76.8 25.9,58.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"89.6,74.4 57.7,92.8 57.7,76.8 89.6,58.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"57.7,40.0 89.6,58.4 57.7,76.8 25.9,58.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"63.3,96.0 95.1,114.4 95.1,88.8 63.3,70.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,96.0 95.1,114.4 95.1,88.8 127.0,70.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 127.0,70.4 95.1,88.8 63.3,70.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-deep-modules",
+   "alt": "A small interface on top of a large implementation",
+   "width": 135,
+   "height": 142,
+   "overrides": {
+    "stagger": 260
+   },
+   "lastStep": 1,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,98.4 67.4,130.4 67.4,76.0 12.0,44.0\" fill=\"#2F5CC8\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"122.8,98.4 67.4,130.4 67.4,76.0 122.8,44.0\" fill=\"#284FB0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"67.4,12.0 122.8,44.0 67.4,76.0 12.0,44.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"42.5,44.0 67.4,58.4 67.4,53.6 42.5,39.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/><polygon points=\"92.4,44.0 67.4,58.4 67.4,53.6 92.4,39.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/><polygon points=\"67.4,24.8 92.4,39.2 67.4,53.6 42.5,39.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,98.4 67.4,130.4 67.4,76.0 12.0,44.0\" fill=\"#2F5CC8\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"122.8,98.4 67.4,130.4 67.4,76.0 122.8,44.0\" fill=\"#284FB0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"67.4,12.0 122.8,44.0 67.4,76.0 12.0,44.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"42.5,44.0 67.4,58.4 67.4,53.6 42.5,39.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/><polygon points=\"92.4,44.0 67.4,58.4 67.4,53.6 92.4,39.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/><polygon points=\"67.4,24.8 92.4,39.2 67.4,53.6 42.5,39.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "concept-toolcraft",
+   "alt": "Layers SI builds on: a working app, building blocks and skills",
+   "width": 163,
+   "height": 180,
+   "overrides": {},
+   "lastStep": 5,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,128.0 81.3,168.0 81.3,164.0 12.0,124.0\" fill=\"rgba(255,255,255,0.10)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"150.6,128.0 81.3,168.0 81.3,164.0 150.6,124.0\" fill=\"rgba(255,255,255,0.07)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"81.3,84.0 150.6,124.0 81.3,164.0 12.0,124.0\" fill=\"rgba(255,255,255,0.05)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"57.7,76.0 81.3,89.6 81.3,83.2 57.7,69.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,76.0 81.3,89.6 81.3,83.2 104.8,69.6\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"81.3,56.0 104.8,69.6 81.3,83.2 57.7,69.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"86.8,92.8 110.4,106.4 110.4,100.0 86.8,86.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"133.9,92.8 110.4,106.4 110.4,100.0 133.9,86.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"110.4,72.8 133.9,86.4 110.4,100.0 86.8,86.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"28.6,92.8 52.2,106.4 52.2,100.0 28.6,86.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"75.7,92.8 52.2,106.4 52.2,100.0 75.7,86.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"52.2,72.8 75.7,86.4 52.2,100.0 28.6,86.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"57.7,109.6 81.3,123.2 81.3,116.8 57.7,103.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,109.6 81.3,123.2 81.3,116.8 104.8,103.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"81.3,89.6 104.8,103.2 81.3,116.8 57.7,103.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"12.0,54.4 81.3,94.4 81.3,92.0 12.0,52.0\" fill=\"rgba(196,181,253,0.28)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"150.6,54.4 81.3,94.4 81.3,92.0 150.6,52.0\" fill=\"rgba(196,181,253,0.2)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"81.3,12.0 150.6,52.0 81.3,92.0 12.0,52.0\" fill=\"rgba(196,181,253,0.14)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,128.0 81.3,168.0 81.3,164.0 12.0,124.0\" fill=\"rgba(15,20,32,0.1)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/><polygon points=\"150.6,128.0 81.3,168.0 81.3,164.0 150.6,124.0\" fill=\"rgba(15,20,32,0.07)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/><polygon points=\"81.3,84.0 150.6,124.0 81.3,164.0 12.0,124.0\" fill=\"rgba(15,20,32,0.05)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"57.7,76.0 81.3,89.6 81.3,83.2 57.7,69.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,76.0 81.3,89.6 81.3,83.2 104.8,69.6\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"81.3,56.0 104.8,69.6 81.3,83.2 57.7,69.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"86.8,92.8 110.4,106.4 110.4,100.0 86.8,86.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"133.9,92.8 110.4,106.4 110.4,100.0 133.9,86.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"110.4,72.8 133.9,86.4 110.4,100.0 86.8,86.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"28.6,92.8 52.2,106.4 52.2,100.0 28.6,86.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"75.7,92.8 52.2,106.4 52.2,100.0 75.7,86.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"52.2,72.8 75.7,86.4 52.2,100.0 28.6,86.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"57.7,109.6 81.3,123.2 81.3,116.8 57.7,103.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"104.8,109.6 81.3,123.2 81.3,116.8 104.8,103.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"81.3,89.6 104.8,103.2 81.3,116.8 57.7,103.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"12.0,54.4 81.3,94.4 81.3,92.0 12.0,52.0\" fill=\"rgba(196,181,253,0.28)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"150.6,54.4 81.3,94.4 81.3,92.0 150.6,52.0\" fill=\"rgba(196,181,253,0.2)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"81.3,12.0 150.6,52.0 81.3,92.0 12.0,52.0\" fill=\"rgba(196,181,253,0.14)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>"
+    }
+   ]
+  },
+  {
+   "name": "project-mach1",
+   "alt": "Project MACH1: composable capability platforms",
+   "width": 190,
+   "height": 141,
+   "overrides": {},
+   "lastStep": 4,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,80.8 95.1,128.8 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,80.8 95.1,128.8 95.1,122.4 178.3,74.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,26.4 178.3,74.4 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"34.4\" x2=\"25.9\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"34.4\" x2=\"164.4\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"42.4\" x2=\"39.7\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"42.4\" x2=\"150.6\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"50.4\" x2=\"53.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"50.4\" x2=\"136.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"58.4\" x2=\"67.4\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"58.4\" x2=\"122.8\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"66.4\" x2=\"81.3\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"66.4\" x2=\"109.0\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"63.3,52.8 95.1,71.2 95.1,48.8 63.3,30.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,52.8 95.1,71.2 95.1,48.8 127.0,30.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 127.0,30.4 95.1,48.8 63.3,30.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"100.7,74.4 132.5,92.8 132.5,60.8 100.7,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"164.4,74.4 132.5,92.8 132.5,60.8 164.4,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"132.5,24.0 164.4,42.4 132.5,60.8 100.7,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"25.9,74.4 57.7,92.8 57.7,76.8 25.9,58.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"89.6,74.4 57.7,92.8 57.7,76.8 89.6,58.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"57.7,40.0 89.6,58.4 57.7,76.8 25.9,58.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"63.3,96.0 95.1,114.4 95.1,88.8 63.3,70.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,96.0 95.1,114.4 95.1,88.8 127.0,70.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 127.0,70.4 95.1,88.8 63.3,70.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,80.8 95.1,128.8 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,80.8 95.1,128.8 95.1,122.4 178.3,74.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,26.4 178.3,74.4 95.1,122.4 12.0,74.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"34.4\" x2=\"25.9\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"34.4\" x2=\"164.4\" y2=\"82.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"42.4\" x2=\"39.7\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"42.4\" x2=\"150.6\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"50.4\" x2=\"53.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"50.4\" x2=\"136.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"58.4\" x2=\"67.4\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"58.4\" x2=\"122.8\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"66.4\" x2=\"81.3\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"66.4\" x2=\"109.0\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"63.3,52.8 95.1,71.2 95.1,48.8 63.3,30.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,52.8 95.1,71.2 95.1,48.8 127.0,30.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 127.0,30.4 95.1,48.8 63.3,30.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"100.7,74.4 132.5,92.8 132.5,60.8 100.7,42.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"164.4,74.4 132.5,92.8 132.5,60.8 164.4,42.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"132.5,24.0 164.4,42.4 132.5,60.8 100.7,42.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"25.9,74.4 57.7,92.8 57.7,76.8 25.9,58.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"89.6,74.4 57.7,92.8 57.7,76.8 89.6,58.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"57.7,40.0 89.6,58.4 57.7,76.8 25.9,58.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"63.3,96.0 95.1,114.4 95.1,88.8 63.3,70.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"127.0,96.0 95.1,114.4 95.1,88.8 127.0,70.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,52.0 127.0,70.4 95.1,88.8 63.3,70.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "project-stratos",
+   "alt": "Project Stratos: the experience layer over the platforms",
+   "width": 190,
+   "height": 149,
+   "overrides": {
+    "stagger": 220
+   },
+   "lastStep": 2,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,88.8 95.1,136.8 95.1,130.4 12.0,82.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,88.8 95.1,136.8 95.1,130.4 178.3,82.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,34.4 178.3,82.4 95.1,130.4 12.0,82.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"42.4\" x2=\"25.9\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"42.4\" x2=\"164.4\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"50.4\" x2=\"39.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"50.4\" x2=\"150.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"58.4\" x2=\"53.6\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"58.4\" x2=\"136.7\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"66.4\" x2=\"67.4\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"66.4\" x2=\"122.8\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"74.4\" x2=\"81.3\" y2=\"122.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"74.4\" x2=\"109.0\" y2=\"122.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,82.4 95.1,117.6 95.1,104.8 34.2,69.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"156.1,82.4 95.1,117.6 95.1,104.8 156.1,69.6\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,34.4 156.1,69.6 95.1,104.8 34.2,69.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"34.2,50.4 95.1,85.6 95.1,82.4 34.2,47.2\" fill=\"rgba(245,247,255,0.16)\" stroke=\"rgba(245,247,255,0.8)\" stroke-width=\"1.2\"/><polygon points=\"156.1,50.4 95.1,85.6 95.1,82.4 156.1,47.2\" fill=\"rgba(245,247,255,0.12)\" stroke=\"rgba(245,247,255,0.8)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 156.1,47.2 95.1,82.4 34.2,47.2\" fill=\"rgba(245,247,255,0.10)\" stroke=\"rgba(245,247,255,0.8)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,88.8 95.1,136.8 95.1,130.4 12.0,82.4\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,88.8 95.1,136.8 95.1,130.4 178.3,82.4\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,34.4 178.3,82.4 95.1,130.4 12.0,82.4\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"42.4\" x2=\"25.9\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"42.4\" x2=\"164.4\" y2=\"90.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"50.4\" x2=\"39.7\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"50.4\" x2=\"150.6\" y2=\"98.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"58.4\" x2=\"53.6\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"58.4\" x2=\"136.7\" y2=\"106.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"66.4\" x2=\"67.4\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"66.4\" x2=\"122.8\" y2=\"114.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"74.4\" x2=\"81.3\" y2=\"122.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"74.4\" x2=\"109.0\" y2=\"122.4\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,82.4 95.1,117.6 95.1,104.8 34.2,69.6\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"156.1,82.4 95.1,117.6 95.1,104.8 156.1,69.6\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/><polygon points=\"95.1,34.4 156.1,69.6 95.1,104.8 34.2,69.6\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"34.2,50.4 95.1,85.6 95.1,82.4 34.2,47.2\" fill=\"rgba(15,20,32,0.1)\" stroke=\"rgba(15,20,32,0.48)\" stroke-width=\"1.2\"/><polygon points=\"156.1,50.4 95.1,85.6 95.1,82.4 156.1,47.2\" fill=\"rgba(15,20,32,0.07)\" stroke=\"rgba(15,20,32,0.48)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 156.1,47.2 95.1,82.4 34.2,47.2\" fill=\"rgba(15,20,32,0.06)\" stroke=\"rgba(15,20,32,0.48)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "project-mission-control",
+   "alt": "Project Mission Control: a steady cadence of delivery",
+   "width": 121,
+   "height": 90,
+   "overrides": {},
+   "lastStep": 3,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,30.4 27.2,39.2 27.2,29.6 12.0,20.8\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"42.5,30.4 27.2,39.2 27.2,29.6 42.5,20.8\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"27.2,12.0 42.5,20.8 27.2,29.6 12.0,20.8\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,43.2 49.4,52.0 49.4,35.2 34.2,26.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"64.7,43.2 49.4,52.0 49.4,35.2 64.7,26.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"49.4,17.6 64.7,26.4 49.4,35.2 34.2,26.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"56.3,56.0 71.6,64.8 71.6,40.8 56.3,32.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"86.8,56.0 71.6,64.8 71.6,40.8 86.8,32.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,23.2 86.8,32.0 71.6,40.8 56.3,32.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"78.5,68.8 93.8,77.6 93.8,46.4 78.5,37.6\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"109.0,68.8 93.8,77.6 93.8,46.4 109.0,37.6\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"93.8,28.8 109.0,37.6 93.8,46.4 78.5,37.6\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,30.4 27.2,39.2 27.2,29.6 12.0,20.8\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"42.5,30.4 27.2,39.2 27.2,29.6 42.5,20.8\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"27.2,12.0 42.5,20.8 27.2,29.6 12.0,20.8\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,43.2 49.4,52.0 49.4,35.2 34.2,26.4\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"64.7,43.2 49.4,52.0 49.4,35.2 64.7,26.4\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"49.4,17.6 64.7,26.4 49.4,35.2 34.2,26.4\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"56.3,56.0 71.6,64.8 71.6,40.8 56.3,32.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"86.8,56.0 71.6,64.8 71.6,40.8 86.8,32.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,23.2 86.8,32.0 71.6,40.8 56.3,32.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"78.5,68.8 93.8,77.6 93.8,46.4 78.5,37.6\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"109.0,68.8 93.8,77.6 93.8,46.4 109.0,37.6\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"93.8,28.8 109.0,37.6 93.8,46.4 78.5,37.6\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  },
+  {
+   "name": "project-design",
+   "alt": "Designing in the open: wireframes, a prototype layer and a finished design, stacked on the shared foundation",
+   "width": 190,
+   "height": 176,
+   "overrides": {},
+   "lastStep": 3,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,116.0 95.1,164.0 95.1,157.6 12.0,109.6\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,116.0 95.1,164.0 95.1,157.6 178.3,109.6\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,61.6 178.3,109.6 95.1,157.6 12.0,109.6\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"69.6\" x2=\"25.9\" y2=\"117.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"69.6\" x2=\"164.4\" y2=\"117.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"77.6\" x2=\"39.7\" y2=\"125.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"77.6\" x2=\"150.6\" y2=\"125.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"85.6\" x2=\"53.6\" y2=\"133.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"85.6\" x2=\"136.7\" y2=\"133.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"93.6\" x2=\"67.4\" y2=\"141.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"93.6\" x2=\"122.8\" y2=\"141.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"101.6\" x2=\"81.3\" y2=\"149.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"101.6\" x2=\"109.0\" y2=\"149.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,109.6 95.1,144.8 95.1,140.0 34.2,104.8\" fill=\"rgba(255,255,255,0.10)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"156.1,109.6 95.1,144.8 95.1,140.0 156.1,104.8\" fill=\"rgba(255,255,255,0.07)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,69.6 156.1,104.8 95.1,140.0 34.2,104.8\" fill=\"rgba(255,255,255,0.05)\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,74.4 120.1,88.8 102.1,99.2 77.1,84.8\" fill=\"none\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><polygon points=\"122.8,90.4 147.8,104.8 129.8,115.2 104.8,100.8\" fill=\"none\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><polygon points=\"73.0,87.2 125.6,117.6 95.1,135.2 42.5,104.8\" fill=\"none\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"34.2,80.8 95.1,116.0 95.1,111.2 34.2,76.0\" fill=\"rgba(196,181,253,0.28)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"156.1,80.8 95.1,116.0 95.1,111.2 156.1,76.0\" fill=\"rgba(196,181,253,0.2)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"95.1,40.8 156.1,76.0 95.1,111.2 34.2,76.0\" fill=\"rgba(196,181,253,0.14)\" stroke=\"#C4B5FD\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"34.2,53.6 95.1,88.8 95.1,82.4 34.2,47.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"156.1,53.6 95.1,88.8 95.1,82.4 156.1,47.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 156.1,47.2 95.1,82.4 34.2,47.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,18.4 118.7,32.0 100.7,42.4 77.1,28.8\" fill=\"rgba(255,255,255,0.45)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><polygon points=\"121.5,33.6 145.0,47.2 127.0,57.6 103.4,44.0\" fill=\"rgba(255,255,255,0.3)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><polygon points=\"73.0,31.2 122.8,60.0 95.1,76.0 45.3,47.2\" fill=\"rgba(255,255,255,0.2)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><line x1=\"34.2\" y1=\"104.8\" x2=\"34.2\" y2=\"53.6\" stroke=\"rgba(255,255,255,0.18)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><line x1=\"95.1\" y1=\"140.0\" x2=\"95.1\" y2=\"88.8\" stroke=\"rgba(255,255,255,0.18)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><line x1=\"156.1\" y1=\"104.8\" x2=\"156.1\" y2=\"53.6\" stroke=\"rgba(255,255,255,0.18)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,116.0 95.1,164.0 95.1,157.6 12.0,109.6\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,116.0 95.1,164.0 95.1,157.6 178.3,109.6\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,61.6 178.3,109.6 95.1,157.6 12.0,109.6\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"69.6\" x2=\"25.9\" y2=\"117.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"69.6\" x2=\"164.4\" y2=\"117.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"77.6\" x2=\"39.7\" y2=\"125.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"77.6\" x2=\"150.6\" y2=\"125.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"85.6\" x2=\"53.6\" y2=\"133.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"85.6\" x2=\"136.7\" y2=\"133.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"93.6\" x2=\"67.4\" y2=\"141.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"93.6\" x2=\"122.8\" y2=\"141.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"101.6\" x2=\"81.3\" y2=\"149.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"101.6\" x2=\"109.0\" y2=\"149.6\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"34.2,109.6 95.1,144.8 95.1,140.0 34.2,104.8\" fill=\"rgba(15,20,32,0.1)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/><polygon points=\"156.1,109.6 95.1,144.8 95.1,140.0 156.1,104.8\" fill=\"rgba(15,20,32,0.07)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/><polygon points=\"95.1,69.6 156.1,104.8 95.1,140.0 34.2,104.8\" fill=\"rgba(15,20,32,0.05)\" stroke=\"rgba(15,20,32,0.55)\" stroke-width=\"1.2\"/><polygon points=\"95.1,74.4 120.1,88.8 102.1,99.2 77.1,84.8\" fill=\"none\" stroke=\"rgba(15,20,32,0.5)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><polygon points=\"122.8,90.4 147.8,104.8 129.8,115.2 104.8,100.8\" fill=\"none\" stroke=\"rgba(15,20,32,0.5)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><polygon points=\"73.0,87.2 125.6,117.6 95.1,135.2 42.5,104.8\" fill=\"none\" stroke=\"rgba(15,20,32,0.5)\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"34.2,80.8 95.1,116.0 95.1,111.2 34.2,76.0\" fill=\"rgba(196,181,253,0.28)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"156.1,80.8 95.1,116.0 95.1,111.2 156.1,76.0\" fill=\"rgba(196,181,253,0.2)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><polygon points=\"95.1,40.8 156.1,76.0 95.1,111.2 34.2,76.0\" fill=\"rgba(196,181,253,0.14)\" stroke=\"#8B6FE8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"34.2,53.6 95.1,88.8 95.1,82.4 34.2,47.2\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"156.1,53.6 95.1,88.8 95.1,82.4 156.1,47.2\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,12.0 156.1,47.2 95.1,82.4 34.2,47.2\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,18.4 118.7,32.0 100.7,42.4 77.1,28.8\" fill=\"rgba(255,255,255,0.45)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><polygon points=\"121.5,33.6 145.0,47.2 127.0,57.6 103.4,44.0\" fill=\"rgba(255,255,255,0.3)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><polygon points=\"73.0,31.2 122.8,60.0 95.1,76.0 45.3,47.2\" fill=\"rgba(255,255,255,0.2)\" stroke=\"rgba(255,255,255,0.8)\" stroke-width=\"1\"/><line x1=\"34.2\" y1=\"104.8\" x2=\"34.2\" y2=\"53.6\" stroke=\"rgba(15,20,32,0.2)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><line x1=\"95.1\" y1=\"140.0\" x2=\"95.1\" y2=\"88.8\" stroke=\"rgba(15,20,32,0.2)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><line x1=\"156.1\" y1=\"104.8\" x2=\"156.1\" y2=\"53.6\" stroke=\"rgba(15,20,32,0.2)\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/>"
+    }
+   ]
+  },
+  {
+   "name": "design-component",
+   "alt": "A library of web components: shared blocks that every SuperApp and Workbench tool uses",
+   "width": 190,
+   "height": 126,
+   "overrides": {
+    "stagger": 90
+   },
+   "lastStep": 9,
+   "dark": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,66.4 95.1,114.4 95.1,108.0 12.0,60.0\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,66.4 95.1,114.4 95.1,108.0 178.3,60.0\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,12.0 178.3,60.0 95.1,108.0 12.0,60.0\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"20.0\" x2=\"25.9\" y2=\"68.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"20.0\" x2=\"164.4\" y2=\"68.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"28.0\" x2=\"39.7\" y2=\"76.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"28.0\" x2=\"150.6\" y2=\"76.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"36.0\" x2=\"53.6\" y2=\"84.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"36.0\" x2=\"136.7\" y2=\"84.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"44.0\" x2=\"67.4\" y2=\"92.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"44.0\" x2=\"122.8\" y2=\"92.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"52.0\" x2=\"81.3\" y2=\"100.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"52.0\" x2=\"109.0\" y2=\"100.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"78.5,32.8 95.1,42.4 95.1,32.8 78.5,23.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"111.8,32.8 95.1,42.4 95.1,32.8 111.8,23.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,13.6 111.8,23.2 95.1,32.8 78.5,23.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"102.1,46.4 118.7,56.0 118.7,46.4 102.1,36.8\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"135.3,46.4 118.7,56.0 118.7,46.4 135.3,36.8\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"118.7,27.2 135.3,36.8 118.7,46.4 102.1,36.8\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"55.0,46.4 71.6,56.0 71.6,36.8 55.0,27.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"88.2,46.4 71.6,56.0 71.6,36.8 88.2,27.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,17.6 88.2,27.2 71.6,36.8 55.0,27.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"125.6,60.0 142.2,69.6 142.2,60.0 125.6,50.4\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"158.9,60.0 142.2,69.6 142.2,60.0 158.9,50.4\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"142.2,40.8 158.9,50.4 142.2,60.0 125.6,50.4\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"78.5,60.0 95.1,69.6 95.1,50.4 78.5,40.8\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"111.8,60.0 95.1,69.6 95.1,50.4 111.8,40.8\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,31.2 111.8,40.8 95.1,50.4 78.5,40.8\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 6,
+     "markup": "<polygon points=\"31.4,60.0 48.0,69.6 48.0,60.0 31.4,50.4\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"64.7,60.0 48.0,69.6 48.0,60.0 64.7,50.4\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"48.0,40.8 64.7,50.4 48.0,60.0 31.4,50.4\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 7,
+     "markup": "<polygon points=\"102.1,73.6 118.7,83.2 118.7,73.6 102.1,64.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"135.3,73.6 118.7,83.2 118.7,73.6 135.3,64.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"118.7,54.4 135.3,64.0 118.7,73.6 102.1,64.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 8,
+     "markup": "<polygon points=\"55.0,73.6 71.6,83.2 71.6,73.6 55.0,64.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"88.2,73.6 71.6,83.2 71.6,73.6 88.2,64.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,54.4 88.2,64.0 71.6,73.6 55.0,64.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 9,
+     "markup": "<polygon points=\"78.5,87.2 95.1,96.8 95.1,77.6 78.5,68.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"111.8,87.2 95.1,96.8 95.1,77.6 111.8,68.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,58.4 111.8,68.0 95.1,77.6 78.5,68.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ],
+   "light": [
+    {
+     "step": 0,
+     "markup": "<polygon points=\"12.0,66.4 95.1,114.4 95.1,108.0 12.0,60.0\" fill=\"rgba(91,140,255,0.20)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"178.3,66.4 95.1,114.4 95.1,108.0 178.3,60.0\" fill=\"rgba(91,140,255,0.14)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><polygon points=\"95.1,12.0 178.3,60.0 95.1,108.0 12.0,60.0\" fill=\"rgba(91,140,255,0.10)\" stroke=\"#5B8CFF\" stroke-width=\"1.5\"/><line x1=\"109.0\" y1=\"20.0\" x2=\"25.9\" y2=\"68.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"81.3\" y1=\"20.0\" x2=\"164.4\" y2=\"68.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"122.8\" y1=\"28.0\" x2=\"39.7\" y2=\"76.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"67.4\" y1=\"28.0\" x2=\"150.6\" y2=\"76.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"136.7\" y1=\"36.0\" x2=\"53.6\" y2=\"84.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"53.6\" y1=\"36.0\" x2=\"136.7\" y2=\"84.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"150.6\" y1=\"44.0\" x2=\"67.4\" y2=\"92.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"39.7\" y1=\"44.0\" x2=\"122.8\" y2=\"92.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"164.4\" y1=\"52.0\" x2=\"81.3\" y2=\"100.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/><line x1=\"25.9\" y1=\"52.0\" x2=\"109.0\" y2=\"100.0\" stroke=\"rgba(91,140,255,0.22)\" stroke-width=\"1\"/>"
+    },
+    {
+     "step": 1,
+     "markup": "<polygon points=\"78.5,32.8 95.1,42.4 95.1,32.8 78.5,23.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"111.8,32.8 95.1,42.4 95.1,32.8 111.8,23.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,13.6 111.8,23.2 95.1,32.8 78.5,23.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 2,
+     "markup": "<polygon points=\"102.1,46.4 118.7,56.0 118.7,46.4 102.1,36.8\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"135.3,46.4 118.7,56.0 118.7,46.4 135.3,36.8\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"118.7,27.2 135.3,36.8 118.7,46.4 102.1,36.8\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 3,
+     "markup": "<polygon points=\"55.0,46.4 71.6,56.0 71.6,36.8 55.0,27.2\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"88.2,46.4 71.6,56.0 71.6,36.8 88.2,27.2\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,17.6 88.2,27.2 71.6,36.8 55.0,27.2\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 4,
+     "markup": "<polygon points=\"125.6,60.0 142.2,69.6 142.2,60.0 125.6,50.4\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"158.9,60.0 142.2,69.6 142.2,60.0 158.9,50.4\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"142.2,40.8 158.9,50.4 142.2,60.0 125.6,50.4\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 5,
+     "markup": "<polygon points=\"78.5,60.0 95.1,69.6 95.1,50.4 78.5,40.8\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"111.8,60.0 95.1,69.6 95.1,50.4 111.8,40.8\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"95.1,31.2 111.8,40.8 95.1,50.4 78.5,40.8\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 6,
+     "markup": "<polygon points=\"31.4,60.0 48.0,69.6 48.0,60.0 31.4,50.4\" fill=\"#C4B5FD\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"64.7,60.0 48.0,69.6 48.0,60.0 64.7,50.4\" fill=\"#A895F0\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/><polygon points=\"48.0,40.8 64.7,50.4 48.0,60.0 31.4,50.4\" fill=\"#E4DCFE\" stroke=\"rgba(255,255,255,0.5)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 7,
+     "markup": "<polygon points=\"102.1,73.6 118.7,83.2 118.7,73.6 102.1,64.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"135.3,73.6 118.7,83.2 118.7,73.6 135.3,64.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"118.7,54.4 135.3,64.0 118.7,73.6 102.1,64.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 8,
+     "markup": "<polygon points=\"55.0,73.6 71.6,83.2 71.6,73.6 55.0,64.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"88.2,73.6 71.6,83.2 71.6,73.6 88.2,64.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"71.6,54.4 88.2,64.0 71.6,73.6 55.0,64.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    },
+    {
+     "step": 9,
+     "markup": "<polygon points=\"78.5,87.2 95.1,96.8 95.1,77.6 78.5,68.0\" fill=\"#5B8CFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"111.8,87.2 95.1,96.8 95.1,77.6 111.8,68.0\" fill=\"#3F6FE0\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/><polygon points=\"95.1,58.4 111.8,68.0 95.1,77.6 78.5,68.0\" fill=\"#86ABFF\" stroke=\"rgba(255,255,255,0.45)\" stroke-width=\"1.2\"/>"
+    }
+   ]
+  }
+ ]
+}

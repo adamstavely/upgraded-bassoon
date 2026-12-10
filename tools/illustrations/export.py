@@ -49,7 +49,20 @@ def export_animated(name, I, s, label, pad=12):
     open(OUT+'dark/'+name+'-animated.svg','w').write(wrap(body))
     open(OUT+'light/'+name+'-animated.svg','w').write(wrap(TAG.sub(fix_tag,body)))
     animated.append((name,total))
+    tuner.append(dict(name=name, alt=label, width=W, height=H, overrides=over, lastStep=I.steps()[1],
+                      dark=tuner_groups(body), light=tuner_groups(TAG.sub(fix_tag,body))))
 animated=[]
+tuner=[]
+GROUP=re.compile(r'<g class="s( arc)?"(?: style="--i:(\d+)")?>(.*?)</g>', re.S)
+def tuner_groups(body):
+    """Split an animated body into its build steps for the animation tuner. Shapes outside any
+    step group (possible when a drawing starts drawing before its first step() call) stay put."""
+    out=[]; pos=0
+    for m in GROUP.finditer(body):
+        if body[pos:m.start()].strip(): out.append(dict(step=None, markup=body[pos:m.start()]))
+        out.append(dict(step='arc' if m.group(1) else int(m.group(2)), markup=m.group(3))); pos=m.end()
+    if body[pos:].strip(): out.append(dict(step=None, markup=body[pos:]))
+    return out
 def export(name, I, s, label, pad=12):
     w,h,mx,my=I.render(s,0,0)
     body,_=I.svg(s,-mx+pad,-my+pad)
@@ -304,4 +317,8 @@ for f in sorted(glob.glob(os.path.join(HERE,'drawings','*.py'))):
 missing=set(ANIM['illustrations'])-{n for n,_ in animated}
 assert not missing, f'animation.json names illustrations the exporter never drew: {sorted(missing)}'
 json.dump([{"name":n,"width":w,"height":h,"alt":a,"dark":f"/illustrations/dark/{n}.svg","light":f"/illustrations/light/{n}.svg"} for n,w,h,a in manifest],open(OUT+'manifest.json','w'),indent=2,ensure_ascii=False)
+# --- the animation tuner (tools/animation-tuner) reads every animated illustration from one file
+TUNER=os.path.join(HERE,'..','animation-tuner','src','app')
+if os.path.isdir(TUNER):
+    json.dump(dict(defaults=ANIM['defaults'], illustrations=tuner), open(os.path.join(TUNER,'illustrations.generated.json'),'w'), indent=1, ensure_ascii=False)
 print(len(manifest), 'illustrations;', len(animated), 'animated:', ', '.join(f'{n} {t}ms' for n,t in animated))
