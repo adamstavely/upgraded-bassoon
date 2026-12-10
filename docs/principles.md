@@ -1,6 +1,6 @@
 ---
 title: "Engineering principles"
-description: "The default decisions we make when we design, build and invest. Use them to settle tradeoffs, not as slogans."
+description: "Six principles for how we design, build and run mission capability."
 pageClass: eo-doc eo-doc--principles
 sidebar: false
 prev: false
@@ -11,61 +11,55 @@ next: false
 
 # Engineering principles
 
-<p class="eo-principles-lede">The strategy only matters if it changes everyday design and investment decisions. These are our default decisions. When a tradeoff is hard, resolve it with these rules.</p>
-
-> Standardize the foundation. Federate the mission.
-
-## The eight decision rules
-
-<StepList>
-
-<StepItem n="01" title="Reuse before build">Search for an existing enterprise capability before creating another. If the enterprise already has it, use it instead of recreating it.</StepItem>
-
-<StepItem n="02" title="Expose capabilities through contracts">Important capabilities have deliberate interfaces. New capabilities are designed to connect with the rest of the enterprise by default.</StepItem>
-
-<StepItem n="03" title="Separate experience from capability">Mission workflows are not constrained by backend system boundaries. Build experiences around the work, not around organizations or technology.</StepItem>
-
-<StepItem n="04" title="Data outlives applications">Design information assets so they stay useful when applications change. Applications may create data. They should not permanently imprison it.</StepItem>
-
-<StepItem n="05" title="Platforms provide paved roads, not gates">Make the secure and interoperable path the easiest path. The compliant path should also be the fastest path.</StepItem>
-
-<StepItem n="06" title="Policy travels with the transaction">Identity, authorization, provenance and handling rules survive system boundaries.</StepItem>
-
-<StepItem n="07" title="AI must be observable and governable">Models and agents need traceability, evaluation, policy enforcement and human oversight. AI features give people the context they need to understand and rely on them appropriately.</StepItem>
-
-<StepItem n="08" title="Design for change">Assume technologies, vendors, models and mission needs will evolve.</StepItem>
-
-</StepList>
-
-## In plain mission language
-
-The same rules, the way we explain them to the people we build for.
+<p class="eo-principles-lede">Six principles for how we design, build and run mission capability. Use them to make decisions and to settle tradeoffs.</p>
 
 <CardGrid :min="220">
-<ConceptCard eyebrow="01" title="Reuse before rebuilding">If the enterprise already has a capability, teams can use it instead of recreating it.</ConceptCard>
-<ConceptCard eyebrow="02" title="Connect by default">New capabilities work with the rest of the enterprise.</ConceptCard>
-<ConceptCard eyebrow="03" title="Keep information usable">Data stays useful beyond the system where it started.</ConceptCard>
-<ConceptCard eyebrow="04" title="Build around the work">Experiences reflect mission workflows, not organizational or technology boundaries.</ConceptCard>
-<ConceptCard eyebrow="05" title="Make AI trustworthy">AI capabilities give people the context to understand them and rely on them appropriately.</ConceptCard>
-<ConceptCard eyebrow="06" title="Common foundations, mission flexibility">Solve common problems once, and let teams adapt capabilities to their mission.</ConceptCard>
+<ConceptCard eyebrow="01" title="Build to endure, engineer to protect">Security and resiliency come first.</ConceptCard>
+<ConceptCard eyebrow="02" title="Mission-driven accountability">We own our impact and outcomes.</ConceptCard>
+<ConceptCard eyebrow="03" title="Human-centered design and engineering">We build with and for the user.</ConceptCard>
+<ConceptCard eyebrow="04" title="Tradecraft mastery">We grow talent as deliberately as we build systems.</ConceptCard>
+<ConceptCard eyebrow="05" title="Trustworthy autonomy">We augment, not replace, human judgment.</ConceptCard>
+<ConceptCard eyebrow="06" title="Loosely coupled, highly aligned">We engineer capabilities that evolve with the mission.</ConceptCard>
 </CardGrid>
 
-## How we govern
+## Build to endure, engineer to protect
 
-**Guardrails where required. Guidance where possible. Autonomy everywhere else.**
+**We treat security and resiliency as a first principle, embedded in every decision, design and deployment.**
 
-Guardrails are few and non-negotiable: security, identity, policy and handling. Guidance covers the paved roads we recommend. Everything else is the team’s call.
+- Embed zero trust, confidentiality and availability into every layer of design, development and deployment. Engineer for high availability, graceful degradation and redundancy.
+- Continuously adapt to stay ahead of threats.
 
-## When in doubt
+## Mission-driven accountability
 
-<StepList>
+**We own our impact and outcomes: technical, operational and ethical.**
 
-<StepItem n="01" title="Compose rather than recreate">Assemble existing capabilities before writing new ones.</StepItem>
+- Engineers are responsible for the mission impact, security and operational behavior of their work.
+- Openly acknowledge mistakes through blameless postmortems, and use telemetry to drive continuous learning, resilience and improvement.
 
-<StepItem n="02" title="Connect rather than duplicate">Integrate with the source of truth instead of copying it.</StepItem>
+## Human-centered design and engineering
 
-<StepItem n="03" title="Standardize the foundation. Federate the mission.">Solve shared problems once, centrally. Leave mission decisions with the teams closest to the mission.</StepItem>
+**We build with and for the user.**
 
-</StepList>
+- Involve end users and tradecraft experts early and often, so solutions align with real mission needs.
+- Prioritize intuitive, usable designs, and continuously adapt based on user feedback and evolving requirements.
 
-Less finding. Less moving. Less waiting. More mission. See how these principles show up in [80 / 15 / 5](/learn/80-15-5), [SuperApps](/learn/superapps) and [MACH architecture](/learn/mach).
+## Tradecraft mastery
+
+**We grow talent as deliberately as we build systems.**
+
+- Promote a culture of lifelong learning, and invest in ongoing mastery of secure development, AI and machine learning (ML) ethics, leadership and core tradecraft skills.
+- Encourage mentorship, knowledge sharing, and the development of sound technical and mission judgment.
+
+## Trustworthy autonomy
+
+**We augment, not replace, human judgment.**
+
+- Ensure all AI and automation are explainable, traceable and always under meaningful human control, with built-in trust calibration and human-in-the-loop oversight.
+- Proactively test, challenge and validate autonomy through red teaming, adversarial exercises and bias mitigation, to maintain trust and mission alignment.
+
+## Loosely coupled, highly aligned
+
+**We engineer capabilities that evolve with the mission.**
+
+- Use open standards, well-documented APIs and modular components to enable agility, collaboration and capability reuse across domains and missions.
+- Design systems to avoid platform lock-in and to adapt quickly to adversarial threats, shifting priorities and emerging technologies.
