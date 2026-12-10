@@ -11,6 +11,8 @@ import './styles/base.css'
 import './styles/chrome.css'
 import './styles/doc.css'
 import Layout from './Layout.vue'
+import 'virtual:group-icons.css'
+import { enhanceAppWithTabs } from 'vitepress-plugin-tabs/client'
 
 // Markdown components
 import IsoFigure from './components/IsoFigure.vue'
@@ -37,6 +39,7 @@ export default {
   extends: DefaultTheme,
   Layout,
   enhanceApp({ app }) {
+    enhanceAppWithTabs(app)
     const md = { IsoFigure, CapabilityBar, CardGrid, ConceptCard, StepList, StepItem, DesignStats, DesignGallery, DesignFindings, ComponentProps, ComponentUsage, ComponentPreview: ComponentTabs }
     for (const [name, c] of Object.entries(md)) app.component(name, c)
 

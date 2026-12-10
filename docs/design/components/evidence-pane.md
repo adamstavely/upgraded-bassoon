@@ -52,6 +52,36 @@ changelog:
 
 <ComponentUsage />
 
+## Add it to your app
+
+:::tabs
+== In a SuperApp
+
+SuperApps use the Vue wrapper, which passes sources as a property and emits `select` as a normal Vue event.
+
+```vue [EvidenceView.vue]
+<script setup lang="ts">
+import { EvidencePane } from '@[org]/evidence-pane/vue'
+defineProps<{ sources: Source[] }>()
+</script>
+
+<template>
+  <EvidencePane :sources="sources" placement="docked" @select="open" />
+</template>
+```
+
+== In a Workbench tool
+
+Workbench tools use the web component directly. SI includes it when it builds a tool that shows sources.
+
+```html [index.html]
+<script type="module" src="/vendor/evidence-pane.js"></script>
+
+<eo-evidence-pane placement="floating" sort="date"></eo-evidence-pane>
+```
+
+:::
+
 ## Accessibility
 
 <StepList>

@@ -142,3 +142,21 @@
 .eo-doc--principles .vp-doc h2 { clear: both; }
 @media (max-width: 640px) { .eo-doc--principles .eo-principle-figure { float: none; width: 200px; margin: 0 0 16px; } }
 .eo-doc--principles .eo-concept-card .figure img { height: 120px; object-fit: contain; }
+
+/* Code blocks, code groups and tabs */
+.vp-doc div[class*='language-'] code { font-size: 14px; line-height: 1.7; }
+.vp-doc .vp-code-group, .vp-doc .plugin-tabs { margin: 24px 0; }
+.vp-doc .plugin-tabs { border: 1px solid var(--eo-color-line); border-radius: 12px; background: transparent; }
+.vp-doc .plugin-tabs--tab-list { border-bottom: 1px solid var(--eo-color-line); }
+.vp-doc .plugin-tabs--content > p { font-size: 16px; }
+
+/* Mermaid diagrams */
+.vp-doc .eo-mermaid { margin: 28px 0; padding: 24px; border: 1px solid var(--eo-color-line); border-radius: 12px; overflow-x: auto; text-align: center; }
+
+/* Acronyms from the shared glossary */
+.vp-doc abbr[title] { text-decoration: underline dotted; text-decoration-color: var(--eo-color-text-mute); text-underline-offset: 3px; cursor: help; }
+
+/* Footnotes */
+.vp-doc .footnote-ref a { text-decoration: none; font-size: 0.75em; }
+.vp-doc .footnotes { font-size: 15px; color: var(--eo-color-text-soft); }
+.vp-doc .footnotes-sep { border: 0; border-top: 1px solid var(--eo-color-line); margin: 48px 0 16px; }

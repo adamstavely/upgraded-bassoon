@@ -2,6 +2,13 @@ import { defineConfig } from 'vitepress'
 import fs from 'node:fs'
 import path from 'node:path'
 import { writeFeed } from './feed'
+import { GLOSSARY_MD } from './glossary'
+import { withMermaid } from 'vitepress-plugin-mermaid'
+import abbr from 'markdown-it-abbr'
+import footnote from 'markdown-it-footnote'
+import { groupIconMdPlugin, groupIconVitePlugin } from 'vitepress-plugin-group-icons'
+import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
+import llmstxt from 'vitepress-plugin-llms'
 
 /**
  * Site-wide settings that change per deployment live here.
@@ -31,7 +38,7 @@ function countWords(src: string) {
   return body.split(/\s+/).filter(Boolean).length
 }
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   title: SITE_TITLE,
   titleTemplate: `:title · ${SITE_TITLE}`,
   description: 'How we build, and why, out in the open.',
@@ -48,8 +55,28 @@ export default defineConfig({
   markdown: {
     image: { lazyLoading: true },
     // Keep heading anchors readable; custom {#ids} in content still win.
-    anchor: { level: [2, 3] }
+    anchor: { level: [2, 3] },
+    config(md) {
+      md.use(footnote)
+      md.use(abbr)
+      md.use(groupIconMdPlugin)
+      md.use(tabsMarkdownPlugin)
+      // Append the shared glossary so every page gets the same abbreviations.
+      // markdown-it-abbr strips the definitions from the output.
+      const parse = md.parse.bind(md)
+      md.parse = (src, env) => parse(`${src}\n\n${GLOSSARY_MD}\n`, env)
+    }
   },
+  vite: {
+    plugins: [
+      groupIconVitePlugin(),
+      // Writes /llms.txt and /llms-full.txt so AI assistants can read the site.
+      llmstxt({ title: SITE_TITLE, description: 'How we build, and why, out in the open.' })
+    ]
+  },
+  // Diagrams from ```mermaid fences, rendered in the browser with no outside calls.
+  mermaid: { fontFamily: 'Inter, system-ui, sans-serif', sequence: { useMaxWidth: true, mirrorActors: false } },
+  mermaidPlugin: { class: 'eo-mermaid' },
   sitemap: SITE_URL ? { hostname: SITE_URL } : undefined,
 
   transformPageData(pageData, { siteConfig }) {
@@ -148,4 +175,4 @@ export default defineConfig({
       }
     }
   } as any
-})
+}))

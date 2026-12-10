@@ -23,6 +23,62 @@ Enterprise identity and access management is mandated: a security token service 
 
 Keep the mandated IAM as the first layer. Add Cerbos as a second, fine-grained layer for attribute and policy based decisions, called by capability platforms and the MCP gateway. Policies live in version control, are reviewed like code, and are shared by every SuperApp and Workbench tool.
 
+## How a request is decided
+
+```mermaid
+sequenceDiagram
+  autonumber
+  participant U as Analyst
+  participant A as SuperApp or tool
+  participant G as MCP gateway
+  participant I as Enterprise IAM
+  participant C as Cerbos
+  participant D as Data
+  U->>A: Opens a record
+  A->>G: Request with token
+  G->>I: Who is this, which roles?
+  I-->>G: Identity and roles
+  G->>C: May this person see this record?
+  C-->>G: Allow, with conditions
+  G->>D: Fetch permitted fields
+  D-->>A: Record, filtered
+```
+
+## Example policy
+
+Illustrative only. The real policies live in the policy repository.
+
+::: code-group
+
+```yaml [record.policy.yaml]
+apiVersion: api.cerbos.dev/v1
+resourcePolicy:
+  resource: record
+  version: default
+  rules:
+    - actions: ["view"]
+      effect: EFFECT_ALLOW
+      roles: ["analyst"]
+      condition:
+        match:
+          all:
+            of:
+              - expr: R.attr.compartment in P.attr.compartments
+              - expr: R.attr.releasability in P.attr.releasability
+```
+
+```ts [check.ts]
+import { GRPC } from '@cerbos/grpc'
+
+const cerbos = new GRPC('policy-decision-point:3593', { tls: true })
+
+export async function canView(principal, record) {
+  return cerbos.isAllowed({ principal, resource: record, action: 'view' })
+}
+```
+
+:::
+
 ## Options considered
 
 | Option | Fine-grained rules | Change speed | Fits mandated IAM |

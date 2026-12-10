@@ -33,6 +33,12 @@ Set these as environment variables at build time:
 - **RSS feed** for the blog at `/feed.xml`, written at build time.
 - **Sitemap** when `DOAE_SITE_URL` is set.
 - **Click to zoom** on article diagrams (`medium-zoom`, bundled).
+- **Diagrams** from ` ```mermaid ` fences (`vitepress-plugin-mermaid`), drawn in the browser and themed for dark and light. Example: RFC-014.
+- **Code groups with file icons** (`::: code-group`, `vitepress-plugin-group-icons`). Example: RFC-014's example policy.
+- **Content tabs** (`:::tabs` with `== Tab name`, `vitepress-plugin-tabs`) for prose and code side by side. Example: the evidence pane's "Add it to your app".
+- **Acronym tooltips** (`markdown-it-abbr`). Acronyms are defined once in `docs/.vitepress/glossary.ts` and apply to every page.
+- **Footnotes** (`markdown-it-footnote`): `text[^id]` and `[^id]: note`. Example: the 80 / 15 / 5 post.
+- **llms.txt**: `/llms.txt` and `/llms-full.txt` are written at build time (`vitepress-plugin-llms`) so AI assistants can read the site.
 - Learn **sidebar**, dark default with a light **appearance toggle**, clean URLs, lazy images, page descriptions from each page's lede for search and link previews.
 
 ## Where things are
