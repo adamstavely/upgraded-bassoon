@@ -76,6 +76,7 @@
   --eo-color-text-mute: #5F6B7D;
   --eo-color-line: rgba(15,20,32,0.12);
   --eo-color-line-soft: rgba(15,20,32,0.08);
+  --eo-color-line-input: #7C8494;
   --eo-color-line-strong: rgba(15,20,32,0.24);
   --eo-color-tier-80: #5B8CFF;
   --eo-color-tier-80-text: #2F5FE0;
@@ -105,6 +106,7 @@
   --eo-color-text-mute: #7C8799;
   --eo-color-line: rgba(255,255,255,0.12);
   --eo-color-line-soft: rgba(255,255,255,0.08);
+  --eo-color-line-input: #6B7385;
   --eo-color-line-strong: rgba(255,255,255,0.24);
   --eo-color-tier-80: #5B8CFF;
   --eo-color-tier-80-text: #8FB0FF;

@@ -136,7 +136,7 @@ h1, h2, h3, .eo-display { font-family: var(--eo-font-display); letter-spacing: v
   font: 16px/1.5 var(--eo-font-body);
   color: var(--eo-color-text);
   background: var(--eo-color-bg-input);
-  border: 1px solid var(--eo-color-line-strong);
+  border: 1px solid var(--eo-color-line-input);
   border-radius: var(--eo-radius-m);
   padding: 14px 16px;
   resize: vertical;

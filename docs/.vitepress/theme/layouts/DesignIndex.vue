@@ -86,11 +86,12 @@ const libLink = realLink(fm.value.library?.componentsLink)
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px; }
 .empty { color: var(--eo-color-text-soft); }
 .library { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 40px; padding: 40px; }
+@media (max-width: 640px) { .library { padding: 24px; gap: 24px; } }
 .library .fig { flex: 0 1 260px; }
-.library .copy { flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px; }
+.library .copy { flex: 1 1 min(420px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 16px; }
 .library h2 { margin: 0; }
 .intro { margin: 0; color: var(--eo-color-text-soft); font-size: 17px; line-height: 1.55; }
-.counts { display: flex; gap: 32px; margin: 8px 0; }
+.counts { display: flex; flex-wrap: wrap; gap: 16px 32px; margin: 8px 0; }
 .counts div { display: flex; flex-direction: column-reverse; }
 .counts dd { margin: 0; font-family: var(--eo-font-display); font-size: 40px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; color: var(--eo-color-text); }
 .counts dt { font-size: 12px; color: var(--eo-color-text-mute); }

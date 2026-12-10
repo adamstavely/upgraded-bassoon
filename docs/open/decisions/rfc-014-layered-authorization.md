@@ -27,6 +27,8 @@ Keep the mandated IAM as the first layer. Add Cerbos as a second, fine-grained l
 
 ```mermaid
 sequenceDiagram
+  accTitle: How a request is decided
+  accDescr: An analyst opens a record in a SuperApp or tool. The request goes with a token to the MCP gateway, which asks enterprise IAM who the person is and which roles they hold, then asks Cerbos whether that person may see the record. Cerbos allows it with conditions, the gateway fetches only the permitted fields, and the filtered record returns to the app.
   autonumber
   participant U as Analyst
   participant A as SuperApp or tool

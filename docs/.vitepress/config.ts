@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { writeFeed } from './feed'
 import { GLOSSARY_MD } from './glossary'
 import { withMermaid } from 'vitepress-plugin-mermaid'
@@ -54,6 +55,8 @@ export default withMermaid(defineConfig({
   srcExclude: ['**/README.md'],
   markdown: {
     image: { lazyLoading: true },
+    // High-contrast light theme: the default github-light token colors fall below 4.5:1.
+    theme: { light: 'github-light-high-contrast', dark: 'github-dark' },
     // Keep heading anchors readable; custom {#ids} in content still win.
     anchor: { level: [2, 3] },
     config(md) {
@@ -61,6 +64,12 @@ export default withMermaid(defineConfig({
       md.use(abbr)
       md.use(groupIconMdPlugin)
       md.use(tabsMarkdownPlugin)
+      // Wide tables scroll inside a focusable, labelled region instead of the page (WCAG 1.4.10, 2.1.1).
+      md.renderer.rules.table_open = (_t, _i, _o, env) => {
+        env.eoTables = (env.eoTables ?? 0) + 1
+        return `<div class="eo-table-wrap" role="region" aria-label="Table ${env.eoTables}" tabindex="0">\n<table>\n`
+      }
+      md.renderer.rules.table_close = () => '</table>\n</div>\n'
       // Append the shared glossary so every page gets the same abbreviations.
       // markdown-it-abbr strips the definitions from the output.
       const parse = md.parse.bind(md)
@@ -68,6 +77,15 @@ export default withMermaid(defineConfig({
     }
   },
   vite: {
+    resolve: {
+      // Accessibility overrides of two default-theme components (see theme/overrides).
+      alias: [
+        { find: /^.*\/VPDocFooter\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPDocFooter.vue', import.meta.url)) },
+        { find: /^.*\/VPNavBarSearchButton\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPNavBarSearchButton.vue', import.meta.url)) },
+        { find: /^.*\/VPContent\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPContent.vue', import.meta.url)) },
+        { find: /^.*\/VPDoc\.vue$/, replacement: fileURLToPath(new URL('./theme/overrides/VPDoc.vue', import.meta.url)) }
+      ]
+    },
     plugins: [
       groupIconVitePlugin(),
       // Writes /llms.txt and /llms-full.txt so AI assistants can read the site.
@@ -136,18 +154,14 @@ export default withMermaid(defineConfig({
     ],
     sidebar: {
       '/learn/': [
-        {
-          text: 'Learn',
-          link: '/learn/',
-          items: [
-            { text: 'Mission engineering', link: '/learn/mission-engineering' },
-            { text: '80 / 15 / 5', link: '/learn/80-15-5' },
-            { text: 'SuperApps', link: '/learn/superapps' },
-            { text: 'MACH architecture', link: '/learn/mach' },
-            { text: 'Deep modules', link: '/learn/deep-modules' },
-            { text: 'Toolcraft', link: '/learn/toolcraft' }
-          ]
-        }
+        // A flat list: a group heading with children renders a focusable <div> that does nothing.
+        { text: 'All concepts', link: '/learn/' },
+        { text: 'Mission engineering', link: '/learn/mission-engineering' },
+        { text: '80 / 15 / 5', link: '/learn/80-15-5' },
+        { text: 'SuperApps', link: '/learn/superapps' },
+        { text: 'MACH architecture', link: '/learn/mach' },
+        { text: 'Deep modules', link: '/learn/deep-modules' },
+        { text: 'Toolcraft', link: '/learn/toolcraft' }
       ]
     },
     outline: { level: [2, 3], label: 'On this page' },

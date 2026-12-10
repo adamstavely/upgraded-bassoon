@@ -10,7 +10,7 @@ defineProps<{ project: Project }>()
   <article class="eo-tile eo-project-card">
     <div class="figure"><IsoFigure :name="project.illustration" decorative /></div>
     <p class="eo-mono eo-eyebrow" :class="project.slug === 'mission-control' && 'eo-text-strong'">{{ project.kicker }}</p>
-    <h3 class="title"><a :href="withBase(project.url)">{{ project.title }}</a></h3>
+    <h2 class="title"><a :href="withBase(project.url)">{{ project.title }}</a></h2>
     <p class="summary">{{ project.summary }}</p>
     <ul class="pillars">
       <li v-for="p in project.pillars" :key="p.title" class="eo-chip">{{ p.title }}</li>
@@ -26,7 +26,7 @@ defineProps<{ project: Project }>()
 <style scoped>
 .eo-project-card { gap: 14px; }
 .figure { padding: 16px 64px 20px; }
-p, h3 { margin: 0; }
+p, h2 { margin: 0; }
 .title { font-family: var(--eo-font-display); font-size: 30px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
 .title a { color: var(--eo-color-text); text-decoration: none; }
 .title a:hover { color: var(--eo-color-tier-80-text); }

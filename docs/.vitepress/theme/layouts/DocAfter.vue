@@ -84,7 +84,7 @@ const relHref = (l: string) => (l.startsWith('/') ? withBase(l) : l)
         <label for="comment" class="eo-mono mute">Your comment</label>
         <textarea id="comment" name="comment" rows="4" required class="eo-input"></textarea>
         <div><button type="submit" class="eo-btn eo-btn--primary">Post comment</button></div>
-        <p v-if="sent" role="status" class="note">{{ sent }}</p>
+        <p role="status" class="note">{{ sent || '' }}</p>
       </form>
       <p v-else class="eo-mono mute">Comments closed {{ formatDay(fm.commentsClose) }}</p>
     </section>
@@ -96,7 +96,7 @@ const relHref = (l: string) => (l.startsWith('/') ? withBase(l) : l)
         <label for="feedback" class="eo-mono mute">What did we miss?</label>
         <textarea id="feedback" name="feedback" rows="4" required class="eo-input"></textarea>
         <div><button type="submit" class="eo-btn eo-btn--primary">Send feedback</button></div>
-        <p v-if="sent" role="status" class="note">{{ sent }}</p>
+        <p role="status" class="note">{{ sent || '' }}</p>
       </form>
     </section>
 
@@ -156,4 +156,5 @@ form { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
   .eo-prevnext { grid-template-columns: 1fr; }
   .eo-related li { grid-template-columns: 1fr; gap: 4px; }
 }
+.note:empty { margin: 0; }
 </style>

@@ -35,7 +35,7 @@ Set these as environment variables at build time:
 - **Click to zoom** on article diagrams (`medium-zoom`, bundled).
 - **Diagrams** from ` ```mermaid ` fences (`vitepress-plugin-mermaid`), drawn in the browser and themed for dark and light. Example: RFC-014.
 - **Code groups with file icons** (`::: code-group`, `vitepress-plugin-group-icons`). Example: RFC-014's example policy.
-- **Content tabs** (`:::tabs` with `== Tab name`, `vitepress-plugin-tabs`) for prose and code side by side. Example: the evidence pane's "Add it to your app".
+- **Content tabs** (`:::tabs` with `== Label`, `vitepress-plugin-tabs`) for prose and code side by side. Keep each label to one word: the plugin builds element ids from it, and a space makes the tab's `aria-controls` invalid. Example: the evidence pane's "Add it to your app".
 - **Acronym tooltips** (`markdown-it-abbr`). Acronyms are defined once in `docs/.vitepress/glossary.ts` and apply to every page.
 - **Footnotes** (`markdown-it-footnote`): `text[^id]` and `[^id]: note`. Example: the 80 / 15 / 5 post.
 - **llms.txt**: `/llms.txt` and `/llms-full.txt` are written at build time (`vitepress-plugin-llms`) so AI assistants can read the site.

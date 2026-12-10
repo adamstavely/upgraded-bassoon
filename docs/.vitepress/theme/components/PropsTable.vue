@@ -3,7 +3,7 @@ defineProps<{ props: { name: string; type: string; default?: string; description
 </script>
 
 <template>
-  <div class="eo-table-wrap">
+  <div class="eo-table-wrap" role="region" aria-label="Properties" tabindex="0">
     <table class="eo-props">
       <thead>
         <tr><th scope="col">Property</th><th scope="col">Type</th><th scope="col">Default</th><th scope="col">Description</th></tr>

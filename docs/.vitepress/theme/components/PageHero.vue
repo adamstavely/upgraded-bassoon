@@ -14,7 +14,7 @@ defineProps<{
 </script>
 
 <template>
-  <header class="eo-hero" :class="{ 'has-figure': illustration }">
+  <div class="eo-hero" :class="{ 'has-figure': illustration }">
     <a v-if="back" class="eo-mono eo-back" :href="withBase(back.link)">← {{ back.text }}</a>
     <div class="row">
       <div class="copy">
@@ -27,7 +27,7 @@ defineProps<{
       </div>
       <div v-if="illustration" class="figure"><IsoFigure :name="illustration" eager /></div>
     </div>
-  </header>
+  </div>
 </template>
 
 <style scoped>

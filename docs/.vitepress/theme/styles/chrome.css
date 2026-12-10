@@ -97,3 +97,15 @@
 
 /* Mobile appearance switch and back-to-top */
 .VPSwitchAppearance { background: var(--eo-color-track) !important; border-color: var(--eo-color-line) !important; }
+
+/* Reflow at 320px (WCAG 1.4.10): tighten the bar so logo, search and menu fit without sideways scrolling. */
+@media (max-width: 400px) {
+  .VPNavBar .wrapper { padding: 0 12px !important; }
+  .VPNavBar .title { font-size: 16px !important; }
+  .VPNavBar .logo { margin-right: 6px; }
+  .VPNavBarHamburger { width: 44px !important; }
+  .VPNavBarSearch { padding-left: 4px !important; }
+}
+
+/* Keep focused elements clear of the sticky header (WCAG 2.4.11 Focus not obscured). */
+html { scroll-padding-top: calc(var(--vp-nav-height) + 16px); }

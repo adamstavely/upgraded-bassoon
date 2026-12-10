@@ -55,7 +55,7 @@ changelog:
 ## Add it to your app
 
 :::tabs
-== In a SuperApp
+== SuperApps
 
 SuperApps use the Vue wrapper, which passes sources as a property and emits `select` as a normal Vue event.
 
@@ -70,7 +70,7 @@ defineProps<{ sources: Source[] }>()
 </template>
 ```
 
-== In a Workbench tool
+== Workbench
 
 Workbench tools use the web component directly. SI includes it when it builds a tool that shows sources.
 

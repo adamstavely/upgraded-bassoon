@@ -58,5 +58,5 @@ button { font: 600 15px/1 var(--eo-font-body); padding: 10px 18px; border-radius
 button:hover { color: var(--eo-color-text); }
 button[aria-pressed='true'] { background: var(--eo-color-tier-80); color: var(--eo-color-on-accent); }
 :deep(.eo-step-list) { margin-bottom: 0 !important; border-bottom: 0; }
-@media (max-width: 640px) { .eo-lens { padding: 20px; } .toggle { flex-wrap: nowrap; } button { padding: 10px 12px; font-size: 14px; white-space: nowrap; } }
+@media (max-width: 640px) { .eo-lens { padding: 20px; } .toggle { flex-wrap: nowrap; max-width: 100%; } button { padding: 10px 12px; font-size: 14px; white-space: nowrap; } }
 </style>

@@ -11,6 +11,7 @@ T={
  "text-mute":{"$type":"color","dark":"#7C8799","light":"#5F6B7D","$description":"Mono labels, metadata"},
  "line":{"$type":"color","dark":"rgba(255,255,255,0.12)","light":"rgba(15,20,32,0.12)","$description":"Card borders, list dividers"},
  "line-soft":{"$type":"color","dark":"rgba(255,255,255,0.08)","light":"rgba(15,20,32,0.08)","$description":"Header and footer rules"},
+ "line-input":{"$type":"color","dark":"#6B7385","light":"#7C8494","$description":"Form field borders; at least 3:1 against the page (WCAG 1.4.11)"},
  "line-strong":{"$type":"color","dark":"rgba(255,255,255,0.24)","light":"rgba(15,20,32,0.24)","$description":"Secondary button border"},
  "tier-80":{"$type":"color","dark":"#5B8CFF","light":"#5B8CFF","$description":"SuperApps, the 80%; also the primary action color"},
  "tier-80-text":{"$type":"color","dark":"#8FB0FF","light":"#2F5FE0","$description":"80% color for text and links"},

@@ -30,6 +30,7 @@ Dark is the default theme. Light is the alternate. Both are defined for every se
 | `--eo-color-line` | `rgba(255,255,255,.12)` | `rgba(15,20,32,.12)` | Card borders, list dividers |
 | `--eo-color-line-soft` | `rgba(255,255,255,.08)` | `rgba(15,20,32,.08)` | Header and footer rules |
 | `--eo-color-line-strong` | `rgba(255,255,255,.24)` | `rgba(15,20,32,.24)` | Secondary button border |
+| `--eo-color-line-input` | `#6B7385` | `#7C8494` | Form field borders, at least 3:1 against the page (WCAG 1.4.11) |
 | `--eo-color-track` | `rgba(255,255,255,.06)` | `rgba(15,20,32,.06)` | Empty part of bars |
 
 ### Tier and accent colors

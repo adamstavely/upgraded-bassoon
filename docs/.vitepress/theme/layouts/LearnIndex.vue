@@ -41,9 +41,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0')
       </section>
 
       <dl class="vocab">
-        <div v-for="(t, i) in fm.vocabulary.terms" :key="t.term">
-          <span class="eo-mono n" aria-hidden="true">{{ pad(i) }}</span>
-          <div><dt>{{ t.term }}</dt><dd>{{ t.def }}</dd></div>
+        <!-- dl > div > dt + dd only; the number is drawn by CSS and hidden from assistive technology -->
+        <div v-for="t in fm.vocabulary.terms" :key="t.term">
+          <dt>{{ t.term }}</dt>
+          <dd>{{ t.def }}</dd>
         </div>
       </dl>
       <p class="closer">{{ fm.vocabulary.closer }}</p>
@@ -66,8 +67,10 @@ const pad = (i: number) => String(i + 1).padStart(2, '0')
 .why { color: var(--eo-color-text-soft); font-size: 15px; }
 .intro { margin: 0; color: var(--eo-color-text-soft); }
 .vocab { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin: 40px 0 0; }
-.vocab > div { display: grid; grid-template-columns: 40px 1fr; padding: 20px 0; border-top: 1px solid var(--eo-color-line); }
-.vocab .n { color: var(--eo-color-text-mute); font-size: 12px; padding-top: 4px; }
+.vocab { counter-reset: vocab; }
+.vocab > div { counter-increment: vocab; display: grid; grid-template-columns: 40px 1fr; padding: 20px 0; border-top: 1px solid var(--eo-color-line); }
+.vocab > div::before { content: counter(vocab, decimal-leading-zero) / ''; grid-row: 1 / span 2; font-family: var(--eo-font-mono); color: var(--eo-color-text-mute); font-size: 12px; padding-top: 4px; }
+.vocab dt, .vocab dd { grid-column: 2; }
 dt { font-family: var(--eo-font-display); font-weight: 600; font-size: 19px; letter-spacing: -0.02em; color: var(--eo-color-text); }
 dd { margin: 4px 0 0; color: var(--eo-color-text-soft); font-size: 15px; line-height: 1.5; }
 .closer { margin: 48px 0 0; font-family: var(--eo-font-display); font-size: 24px; font-weight: 500; letter-spacing: -0.02em; color: var(--eo-color-text); }
