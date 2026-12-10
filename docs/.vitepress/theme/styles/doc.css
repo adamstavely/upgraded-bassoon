@@ -131,3 +131,8 @@
 
 /* Article figures stay readable instead of filling the column. */
 .eo-doc .vp-doc .eo-figure img { max-width: 560px; }
+
+/* Engineering principles page */
+.eo-doc--principles .vp-doc .eo-eyebrow { margin: 0 0 12px; color: var(--eo-color-text-mute); }
+.eo-doc--principles .vp-doc h1 { margin: 0 0 16px; font-family: var(--eo-font-display); font-size: clamp(36px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; color: var(--eo-color-text); }
+.eo-doc--principles .vp-doc .eo-principles-lede { font-size: 20px; line-height: 1.55; color: var(--eo-color-text-soft); max-width: 680px; }

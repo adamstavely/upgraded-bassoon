@@ -102,6 +102,7 @@ export default defineConfig({
     logo: { dark: '/illustrations/dark/logo-cube.svg', light: '/illustrations/light/logo-cube.svg', alt: '' },
     nav: [
       { text: 'Learn', link: '/learn/', activeMatch: '^/learn/' },
+      { text: 'Principles', link: '/principles', activeMatch: '^/principles' },
       { text: 'Blog', link: '/blog/', activeMatch: '^/blog/' },
       { text: 'Building in the open', link: '/open/', activeMatch: '^/open/' },
       { text: 'Designing in the open', link: '/design/', activeMatch: '^/design/' }
