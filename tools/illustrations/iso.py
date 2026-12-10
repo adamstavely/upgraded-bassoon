@@ -7,24 +7,43 @@ class Scene:
     def add(self, svgfn): self.items.append(svgfn)
 def proj(x,y,z,s): return ((x-y)*s*COS, (x+y)*s*0.5 - z*s)
 class Iso:
-    def __init__(self): self.polys=[]; self.raw=[]; self.anchors={}; self.cur=None
-    # Animation steps: everything drawn after step(n) belongs to build step n. svg(groups=True)
-    # wraps each run of one step in <g class="s" style="--i:n">; without it the output is unchanged.
-    # Step numbers double as timing: the page staggers each step by --i x 110ms.
+    def __init__(self): self.polys=[]; self.raw=[]; self.anchors={}; self.cur=None; self._call=0; self._inbox=False
+    # Animation steps. A build step is a group of shapes that rises into place together; the page
+    # staggers step n by n x --eo-anim-stagger (see styles/base.css and animation.json).
+    # Explicit: call step(n) and everything drawn after it belongs to step n ('arc' is the
+    # promotion arc, which lands last). Automatic: if a drawing never calls step(), each box() or
+    # ghost() starts a new step and loose shapes (grid lines, screens, dashes) join the step before.
+    # svg(groups=True) wraps each run of one step in <g class="s" style="--i:n">; without groups
+    # the output is unchanged.
     def step(self, n): self.cur=n
-    def _g(self, attr): return dict(attr, _g=self.cur)
+    def _g(self, attr):
+        if not self._inbox: self._call+=1
+        return dict(attr, _g=self.cur, _c=self._call, _b=self._inbox)
     def poly(self, pts3, **attr): self.polys.append(('poly',pts3,self._g(attr)))
     def line(self, a3, b3, **attr): self.polys.append(('line',[a3,b3],self._g(attr)))
     def circ(self, c3, r, **attr): self.polys.append(('circ',[c3],self._g(dict(attr,r=r))))
     def ell(self, c3, rx, ry, **attr): self.polys.append(('ell',[c3],self._g(dict(attr,rx=rx,ry=ry))))
     def path_q(self, a3, b3, lift, **attr): self.polys.append(('q',[a3,b3],self._g(dict(attr,lift=lift))))
+    def steps(self):
+        """The build step of every shape, in draw order, and the last numeric step."""
+        if any(a.get('_g') is not None for _,_,a in self.polys):
+            out=[a.get('_g') for _,_,a in self.polys]
+        else:
+            out=[]; n=-1; last=None
+            for _,_,a in self.polys:
+                if a['_b'] and a['_c']!=last: n+=1; last=a['_c']
+                out.append(max(n,0))
+        nums=[g for g in out if isinstance(g,int)]
+        return out, (max(nums) if nums else 0)
     def anchor(self, name, p3): self.anchors[name]=p3
     def box(self,x0,x1,y0,y1,z0,z1,top,left,right,stroke="rgba(255,255,255,0.35)",sw=1.2,dash=None):
         T=[(x0,y0,z1),(x1,y0,z1),(x1,y1,z1),(x0,y1,z1)]
         L=[(x0,y1,z0),(x1,y1,z0),(x1,y1,z1),(x0,y1,z1)]
         R=[(x1,y0,z0),(x1,y1,z0),(x1,y1,z1),(x1,y0,z1)]
         a=dict(stroke=stroke,sw=sw,dash=dash)
+        self._call+=1; self._inbox=True
         self.poly(L,fill=left,**a); self.poly(R,fill=right,**a); self.poly(T,fill=top,**a)
+        self._inbox=False
     def ghost(self,x0,x1,y0,y1,z0,z1,col="rgba(255,255,255,0.28)"):
         self.box(x0,x1,y0,y1,z0,z1,"none","none","none",stroke=col,sw=1.2,dash="5 5")
     def render(self, s, maxw, maxh, pad=8):
@@ -38,11 +57,11 @@ class Iso:
         return w,h,min(xs),min(ys)
     def svg(self, s, dx, dy, groups=False):
         P=lambda q:(proj(*q,s)[0]+dx, proj(*q,s)[1]+dy)
-        out=[]; open_g=None
-        for k,p,a in self.polys:
-            if groups and a.get('_g')!=open_g:
+        out=[]; open_g=None; steps=self.steps()[0] if groups else None
+        for idx,(k,p,a) in enumerate(self.polys):
+            if groups and steps[idx]!=open_g:
                 if open_g is not None: out.append('</g>')
-                open_g=a.get('_g')
+                open_g=steps[idx]
                 if open_g is not None:
                     cls='s arc' if open_g=='arc' else 's'
                     out.append(f'<g class="{cls}"' + ('' if open_g=='arc' else f' style="--i:{open_g}"') + '>')

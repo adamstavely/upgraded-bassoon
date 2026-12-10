@@ -38,6 +38,7 @@ Skip link, `lang="en-US"`, visible 2px focus outline, alt text on every illustra
 - **Diagrams:** give every ` ```mermaid ` block an `accTitle` and an `accDescr`.
 - **Tabs:** keep `:::tabs` labels to one word.
 - **Images:** add alt text to `public/illustrations/manifest.json` for every new illustration, and pass `decorative` when the image repeats nearby text.
+- **Animation:** hero illustrations build in once on load, in under 5 seconds (the generator enforces it), and not at all under `prefers-reduced-motion`. Don't loop them or make them longer; that would need a pause control (WCAG 2.2.2).
 - **Colors:** use the tokens; text needs 4.5:1, borders that identify controls need 3:1.
 - **Tables:** write Markdown tables with a header row; they are wrapped for scrolling automatically.
 - **Re-test:** run axe on changed pages in both themes and at 320px wide before merging.

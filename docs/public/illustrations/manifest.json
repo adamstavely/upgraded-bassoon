@@ -342,5 +342,13 @@
     "alt": "Four separate modules on one foundation, joined only by dashed contract lines",
     "dark": "/illustrations/dark/principle-coupled.svg",
     "light": "/illustrations/light/principle-coupled.svg"
+  },
+  {
+    "name": "deep-vs-shallow",
+    "width": 640,
+    "height": 300,
+    "alt": "A deep module has a narrow interface over a large implementation; a shallow module has a wide interface over a small one",
+    "dark": "/illustrations/dark/deep-vs-shallow.svg",
+    "light": "/illustrations/light/deep-vs-shallow.svg"
   }
 ]

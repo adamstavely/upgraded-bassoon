@@ -1,8 +1,9 @@
 <script setup lang="ts">
 // The hero row used by every page: eyebrow, h1, lede, optional illustration on the right.
+// The illustration builds itself in on load when tools/illustrations/animation.json lists it.
 import { withBase } from 'vitepress'
 import IsoFigure from './IsoFigure.vue'
-import AnimatedFigure from './AnimatedFigure.vue'
+import AnimatedFigure, { hasAnimated } from './AnimatedFigure.vue'
 defineProps<{
   eyebrow?: string
   title: string
@@ -11,8 +12,8 @@ defineProps<{
   back?: { text: string; link: string }
   size?: 'xl' | 'l'
   tone?: 'accent' | 'violet'
-  /** Build the illustration in on load (needs a <name>-animated.svg from the generator). */
-  animated?: boolean
+  /** Show the still illustration even when an animated variant exists. */
+  still?: boolean
 }>()
 </script>
 
@@ -29,7 +30,7 @@ defineProps<{
         <slot />
       </div>
       <div v-if="illustration" class="figure">
-        <AnimatedFigure v-if="animated" :name="illustration" />
+        <AnimatedFigure v-if="!still && hasAnimated(illustration)" :name="illustration" />
         <IsoFigure v-else :name="illustration" eager />
       </div>
     </div>

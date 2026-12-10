@@ -1,0 +1,18 @@
+{
+  "$comment": "Which illustrations build themselves in on load, and their timing. 'defaults' are the site-wide values (keep them in step with .eo-anim in docs/.vitepress/theme/styles/base.css); an entry under 'illustrations' may override any of them. Times in ms, rise in px. Total length is about steps x stagger + step x 0.9 + arc (if the drawing has an arc), else steps x stagger + step. Keep every total under 5000 ms.",
+  "defaults": { "step": 700, "stagger": 140, "rise": 14, "arc": 1000 },
+  "illustrations": {
+    "hero-scene": {},
+    "concept-mission-engineering": {},
+    "concept-80-15-5": {},
+    "concept-superapps": {},
+    "concept-mach": {},
+    "concept-deep-modules": { "stagger": 260 },
+    "concept-toolcraft": {},
+    "project-mach1": {},
+    "project-stratos": { "stagger": 220 },
+    "project-mission-control": {},
+    "project-design": {},
+    "design-component": { "stagger": 90 }
+  }
+}

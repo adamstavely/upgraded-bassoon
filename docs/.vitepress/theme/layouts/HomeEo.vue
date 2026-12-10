@@ -19,7 +19,7 @@ const latestDesign = design.items[0]
 <template>
   <div class="eo-page">
     <div class="eo-wrap">
-      <PageHero :eyebrow="fm.hero.eyebrow" :title="fm.hero.title" :lede="fm.hero.lede" :illustration="fm.hero.illustration" animated>
+      <PageHero :eyebrow="fm.hero.eyebrow" :title="fm.hero.title" :lede="fm.hero.lede" :illustration="fm.hero.illustration">
         <div class="eo-actions">
           <a v-for="a in fm.hero.actions" :key="a.text" :href="withBase(a.link)" class="eo-btn" :class="`eo-btn--${a.theme}`">{{ a.text }}</a>
         </div>

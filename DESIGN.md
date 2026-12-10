@@ -112,6 +112,7 @@ Below 768px: display-xl drops to 44px, display-l to 40px, display-m to 30px, h2 
 - `--eo-motion-base` 200ms for the lens toggle and filter chips.
 - Easing `cubic-bezier(.2,0,0,1)`.
 - Respect `prefers-reduced-motion`: no transitions, no animated illustrations.
+- Hero illustrations build in once on load: each build step rises 14px and fades in over 700ms, steps 140ms apart, and the promotion arc lands last. About 3.6s for the homepage hero, 1 to 1.5s for concept and project heroes, never 5s or more. Timing is in `tools/illustrations/animation.json`; see §7.
 - Optional: on the home page the hero can step through `stage-0` to `stage-3` as the reader scrolls. Off for reduced motion.
 
 ## 6. Components
@@ -196,4 +197,8 @@ A point `(x, y, z)` in world units maps to screen `((x - y) * s * 0.866, (x + y)
 - Swap dark and light files with the theme (see `IsoFigure` in `HANDOFF.md`). Don't recolor with CSS filters.
 - Every illustration has alt text in the manifest. Decorative uses (the logo next to the wordmark) get `alt=""`.
 - Scale with `width: 100%; height: auto`. Don't crop.
-- To make a new illustration, extend the generator rather than drawing by hand, so the projection and palette stay exact.
+- To make a new illustration, extend the generator rather than drawing by hand, so the projection and palette stay exact: `python3 tools/illustrations/new.py NAME --alt "..." --template scene --animate` writes `tools/illustrations/drawings/NAME.py` from the blocks in `kit.py`, exports it and writes a preview page. The `new-illustration` skill in `.claude/skills/` walks through the whole process.
+
+### Animation
+
+Illustrations listed in `tools/illustrations/animation.json` also get a `<name>-animated.svg` copy whose shapes are grouped by build step. `PageHero` shows that copy whenever it exists (pass `still` to opt out). A drawing sets its steps with `I.step(n)`; without any, each block is its own step. The exporter writes the step count and any timing overrides onto the SVG and refuses a build-up of 5 seconds or more. Animated now: `hero-scene`, the six `concept-` glyphs, the three `project-` glyphs, `project-design` and `design-component`.
