@@ -296,11 +296,51 @@
     "light": "/illustrations/light/design-component.svg"
   },
   {
-    "name": "deep-vs-shallow",
-    "width": 640,
-    "height": 300,
-    "alt": "A deep module has a narrow interface over a large implementation; a shallow module has a wide interface over a small one",
-    "dark": "/illustrations/dark/deep-vs-shallow.svg",
-    "light": "/illustrations/light/deep-vs-shallow.svg"
+    "name": "principle-endure",
+    "width": 190,
+    "height": 149,
+    "alt": "Two redundant SuperApps behind a perimeter wall on the shared foundation",
+    "dark": "/illustrations/dark/principle-endure.svg",
+    "light": "/illustrations/light/principle-endure.svg"
+  },
+  {
+    "name": "principle-accountability",
+    "width": 190,
+    "height": 178,
+    "alt": "A capability linked to the outcome it owns, with telemetry bars rising above it",
+    "dark": "/illustrations/dark/principle-accountability.svg",
+    "light": "/illustrations/light/principle-accountability.svg"
+  },
+  {
+    "name": "principle-human-centered",
+    "width": 190,
+    "height": 136,
+    "alt": "Capabilities arranged around a person standing at the center of the foundation",
+    "dark": "/illustrations/dark/principle-human-centered.svg",
+    "light": "/illustrations/light/principle-human-centered.svg"
+  },
+  {
+    "name": "principle-tradecraft",
+    "width": 235,
+    "height": 110,
+    "alt": "Six rising steps, violet practice growing into blue mastery",
+    "dark": "/illustrations/dark/principle-tradecraft.svg",
+    "light": "/illustrations/light/principle-tradecraft.svg"
+  },
+  {
+    "name": "principle-autonomy",
+    "width": 190,
+    "height": 149,
+    "alt": "A white tower overseeing an automated Workbench tool through dashed lines of sight",
+    "dark": "/illustrations/dark/principle-autonomy.svg",
+    "light": "/illustrations/light/principle-autonomy.svg"
+  },
+  {
+    "name": "principle-coupled",
+    "width": 190,
+    "height": 141,
+    "alt": "Four separate modules on one foundation, joined only by dashed contract lines",
+    "dark": "/illustrations/dark/principle-coupled.svg",
+    "light": "/illustrations/light/principle-coupled.svg"
   }
 ]

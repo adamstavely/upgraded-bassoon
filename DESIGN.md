@@ -148,7 +148,7 @@ Focus: every interactive element shows a 2px `tier-80-text` outline with 2px off
 
 ## 7. Illustrations
 
-All illustrations are isometric blueprints, exported as standalone SVG in `public/illustrations/dark/` and `public/illustrations/light/`. `public/illustrations/manifest.json` lists each file with its size and alt text. 38 illustrations, 76 files.
+All illustrations are isometric blueprints, exported as standalone SVG in `public/illustrations/dark/` and `public/illustrations/light/`. `public/illustrations/manifest.json` lists each file with its size and alt text. 44 illustrations, 88 files.
 
 ### Projection
 
@@ -188,6 +188,7 @@ A point `(x, y, z)` in world units maps to screen `((x - y) * s * 0.866, (x + y)
 | `deep-vs-shallow` | Ousterhout rectangles (2D, not isometric) | Deep modules |
 | `project-design` | Wireframe, prototype and finished layers stacked on the foundation | Designing in the open |
 | `design-component` | A grid of blue and violet component blocks | Component pages, library panel |
+| `principle-endure`, `principle-accountability`, `principle-human-centered`, `principle-tradecraft`, `principle-autonomy`, `principle-coupled` | One glyph per engineering principle | Engineering principles |
 
 ### Rules
 

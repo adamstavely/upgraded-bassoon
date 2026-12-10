@@ -205,6 +205,68 @@ def d_component():
         else: I.box(x0,x0+1.2,y0,y0+1.2,0.4,0.4+h,"#E4DCFE",C15,"#A895F0",stroke="rgba(255,255,255,0.5)")
     return I
 export('design-component',d_component(),16,'A library of web components: shared blocks that every SuperApp and Workbench tool uses')
+# --- engineering principles, one glyph each
+SA=(SA_TOP,C80,"#3F6FE0"); WB=("#E4DCFE",C15,"#A895F0"); TW=("#FFFFFF","#EEF1F8","#C9D0DE")
+def blk(I,x0,x1,y0,y1,z0,z1,c,st="rgba(255,255,255,0.45)"): I.box(x0,x1,y0,y1,z0,z1,*c,stroke=st)
+def pr_endure():
+    # A SuperApp and its redundant twin behind a perimeter wall
+    I=G(); base(I); z=0.4; t=0.3; h=1.0
+    blk(I,0,t,0,6,z,z+h,TW,"rgba(255,255,255,0.9)"); blk(I,t,6,0,t,z,z+h,TW,"rgba(255,255,255,0.9)")
+    blk(I,1.0,2.8,1.0,4.9,z,z+2.4,SA); blk(I,3.4,5.0,1.0,4.9,z,z+2.4,SA)
+    for (x0,y0) in [(1.4,1.4),(3.7,1.4)]:
+        I.poly([(x0,y0,z+2.4),(x0+1.0,y0,z+2.4),(x0+1.0,y0+3.1,z+2.4),(x0,y0+3.1,z+2.4)],fill="rgba(255,255,255,0.14)",stroke="rgba(255,255,255,0.7)",sw=1.2)
+    blk(I,6-t,6,t,6,z,z+h,TW,"rgba(255,255,255,0.9)"); blk(I,t,6-t,6-t,6,z,z+h,TW,"rgba(255,255,255,0.9)")
+    return I
+def pr_accountability():
+    # A capability tied to the outcome it owns, with telemetry rising from it
+    I=G(); base(I); z=0.4
+    blk(I,1.4,4.6,1.4,4.6,z,z+1.8,SA)
+    for (a,b) in [(1.4,4.6),(4.6,4.6),(4.6,1.4),(1.4,1.4)]: I.line((a,b,z+1.8),(a,b,z+4.4),stroke="rgba(245,247,255,0.6)",sw=1.2,dash="4 4")
+    I.box(1.4,4.6,1.4,4.6,z+4.4,z+4.65,"rgba(245,247,255,0.10)","rgba(245,247,255,0.16)","rgba(245,247,255,0.12)",stroke="rgba(245,247,255,0.8)",sw=1.2)
+    for i,hh in enumerate([0.6,1.1,1.6]): blk(I,1.8+i*0.9,2.5+i*0.9,2.6,3.4,z+4.65,z+4.65+hh,TW,"rgba(255,255,255,0.9)")
+    return I
+def pr_human():
+    # Capabilities arranged around the person at the center
+    I=G(); base(I); z=0.4
+    I.ell((3,3,z),46,24,fill="rgba(245,247,255,0.16)")
+    for (x0,y0,c) in [(0.6,0.6,SA),(4.0,0.6,WB)]: blk(I,x0,x0+1.4,y0,y0+1.4,z,z+1.2,c)
+    blk(I,0.6,2.0,4.0,5.4,z,z+1.2,WB)
+    blk(I,2.6,3.4,2.6,3.4,z,z+2.0,TW,"rgba(255,255,255,0.9)")
+    blk(I,4.0,5.4,4.0,5.4,z,z+1.2,SA)
+    return I
+def pr_tradecraft():
+    # Skills built step by step: violet practice rising into blue mastery
+    I=G()
+    for i in range(6):
+        x0=i*1.2; y0=-i*1.2; h=0.6+0.75*i
+        blk(I,x0,x0+1.0,y0,y0+1.0,0,h,WB if i<3 else SA)
+    I.line((-0.3,1.3,0),(7.3,-6.3,0),stroke="rgba(255,255,255,0.15)",sw=1)
+    return I
+def pr_autonomy():
+    # An automated tool under human oversight
+    I=G(); base(I); z=0.4; L=dict(stroke="rgba(245,247,255,0.85)",sw=1.5,dash="4 4")
+    blk(I,2.8,5.2,0.8,3.2,z,z+1.6,WB,"rgba(255,255,255,0.5)")
+    I.poly([(3.2,1.2,z+1.6),(4.8,1.2,z+1.6),(4.8,2.8,z+1.6),(3.2,2.8,z+1.6)],fill="rgba(255,255,255,0.35)",stroke="rgba(255,255,255,0.8)",sw=1.2)
+    blk(I,0.8,1.6,4.0,4.8,z,z+3.8,TW,"rgba(255,255,255,0.9)")
+    top=(1.6,4.0,z+3.8)
+    for p in [(3.2,1.2,z+1.6),(3.2,2.8,z+1.6),(4.8,2.8,z+1.6)]: I.line(top,p,**L)
+    return I
+def pr_coupled():
+    # Separate modules on one foundation, joined only by contracts
+    I=G(); base(I); z=0.4; h=[1.4,1.0,1.0,1.8]; C=[SA,WB,SA,SA]
+    pos=[(0.5,0.5),(3.7,0.5),(0.5,3.7),(3.7,3.7)]
+    for (x0,y0),hh,c in zip(pos,h,C): blk(I,x0,x0+1.8,y0,y0+1.8,z,z+hh,c)
+    tops=[(x0+0.9,y0+0.9,z+hh) for (x0,y0),hh in zip(pos,h)]
+    for a,b in [(0,1),(0,2),(1,3),(2,3)]: I.line(tops[a],tops[b],stroke="rgba(196,181,253,0.75)",sw=1.5,dash="6 5")
+    for p in tops: I.circ(p,3.5,fill="#FFFFFF")
+    return I
+for n,f,l in [('principle-endure',pr_endure,'Two redundant SuperApps behind a perimeter wall on the shared foundation'),
+              ('principle-accountability',pr_accountability,'A capability linked to the outcome it owns, with telemetry bars rising above it'),
+              ('principle-human-centered',pr_human,'Capabilities arranged around a person standing at the center of the foundation'),
+              ('principle-tradecraft',pr_tradecraft,'Six rising steps, violet practice growing into blue mastery'),
+              ('principle-autonomy',pr_autonomy,'A white tower overseeing an automated Workbench tool through dashed lines of sight'),
+              ('principle-coupled',pr_coupled,'Four separate modules on one foundation, joined only by dashed contract lines')]:
+    export(n,f(),16,l)
 import json
 json.dump([{"name":n,"width":w,"height":h,"alt":a,"dark":f"/illustrations/dark/{n}.svg","light":f"/illustrations/light/{n}.svg"} for n,w,h,a in manifest],open(OUT+'manifest.json','w'),indent=2,ensure_ascii=False)
 print(len(manifest))

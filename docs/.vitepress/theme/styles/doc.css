@@ -137,3 +137,8 @@
 .eo-doc--principles .vp-doc h1 { margin: 0 0 16px; font-family: var(--eo-font-display); font-size: clamp(36px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; color: var(--eo-color-text); }
 .eo-doc--principles .vp-doc .eo-principles-lede { font-size: 20px; line-height: 1.55; color: var(--eo-color-text-soft); max-width: 680px; }
 .eo-doc--principles .vp-doc h2 + p strong { font-family: var(--eo-font-display); font-size: 20px; font-weight: 500; color: var(--eo-color-text); }
+.eo-doc--principles .eo-principle-figure { float: right; width: 220px; margin: 0 0 16px 32px; }
+.eo-doc--principles .eo-principle-figure .eo-figure { margin: 0; }
+.eo-doc--principles .vp-doc h2 { clear: both; }
+@media (max-width: 640px) { .eo-doc--principles .eo-principle-figure { float: none; width: 200px; margin: 0 0 16px; } }
+.eo-doc--principles .eo-concept-card .figure img { height: 120px; object-fit: contain; }
