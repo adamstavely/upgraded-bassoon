@@ -1,5 +1,6 @@
 """Regenerate every isometric illustration (dark and light) into docs/public/illustrations.
-Run: python3 tools/illustrations/export.py && python3 tools/illustrations/deep2d.py
+Run: npm run illustrations  (export.py, then deep2d.py)
+New illustrations go in drawings/, one file each: python3 tools/illustrations/new.py --help
 """
 import sys, re, os, math
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -25,6 +26,30 @@ def fix_tag(m):
     if name=='polygon' and 'fill="#C4B5FD"' in t and 'stroke=' not in t: t=t.replace('fill="#C4B5FD"','fill="#8B6FE8"')
     return t
 manifest=[]
+import json
+ANIM=json.load(open(os.path.join(HERE,'animation.json')))
+UNITS={'step':'ms','stagger':'ms','rise':'px','arc':'ms'}
+def anim_total(name, I):
+    """Length of the build-up in ms, from the step count and the timing in animation.json."""
+    t=dict(ANIM['defaults'], **ANIM['illustrations'][name]); g,n=I.steps()
+    return round(n*t['stagger'] + (t['step']*0.9 + t['arc'] if 'arc' in g else t['step']))
+def export_animated(name, I, s, label, pad=12):
+    """An inline-ready variant whose pieces are grouped by build step for CSS animation.
+    Written as <name>-animated.svg, not listed in the manifest. Uses aria-label rather than
+    <title id>, so two copies (dark and light) can sit in one page without duplicate ids.
+    The root carries --n (the last step) and any timing overrides from animation.json."""
+    w,h,mx,my=I.render(s,0,0)
+    body,_=I.svg(s,-mx+pad,-my+pad,groups=True)
+    W,H=int(w+2*pad+0.5),int(h+2*pad+0.5)
+    over=ANIM['illustrations'][name]
+    style=f'--n:{I.steps()[1]}'+''.join(f';--eo-anim-{k}:{v}{UNITS[k]}' for k,v in over.items())
+    total=anim_total(name, I)
+    assert total<5000, f'{name}: build-up is {total} ms; keep it under 5000 (WCAG 2.2.2)'
+    def wrap(b): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}" class="eo-anim" style="{style}" data-total="{total}">{b}</svg>\n'
+    open(OUT+'dark/'+name+'-animated.svg','w').write(wrap(body))
+    open(OUT+'light/'+name+'-animated.svg','w').write(wrap(TAG.sub(fix_tag,body)))
+    animated.append((name,total))
+animated=[]
 def export(name, I, s, label, pad=12):
     w,h,mx,my=I.render(s,0,0)
     body,_=I.svg(s,-mx+pad,-my+pad)
@@ -33,6 +58,7 @@ def export(name, I, s, label, pad=12):
     open(OUT+'dark/'+name+'.svg','w').write(wrap(body))
     open(OUT+'light/'+name+'.svg','w').write(wrap(TAG.sub(fix_tag,body)))
     manifest.append((name,W,H,label))
+    if name in ANIM['illustrations']: export_animated(name, I, s, label, pad)
 # --- scenes from the cover world
 export('hero-scene', world(3,promote=True), 34, 'Isometric blueprint of the whole model: shared foundation, SuperApps, Workbench tools with one promoted, and the edge tower')
 export('stage-0-foundation', world(0,tiles=True), 34, 'The shared foundation with four modules and dashed outlines of what will be built')
@@ -267,6 +293,15 @@ for n,f,l in [('principle-endure',pr_endure,'Two redundant SuperApps behind a pe
               ('principle-autonomy',pr_autonomy,'A white tower overseeing an automated Workbench tool through dashed lines of sight'),
               ('principle-coupled',pr_coupled,'Four separate modules on one foundation, joined only by dashed contract lines')]:
     export(n,f(),16,l)
-import json
+# --- drawings/: one file per illustration, written by new.py. Each defines NAME, ALT, SCALE and draw().
+import importlib.util, glob
+for f in sorted(glob.glob(os.path.join(HERE,'drawings','*.py'))):
+    if os.path.basename(f).startswith('_'): continue
+    spec=importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    assert m.NAME==os.path.basename(f)[:-3], f'{f}: NAME must match the file name'
+    assert m.NAME not in {n for n,*_ in manifest}, f'{m.NAME}: name already used by export.py'
+    export(m.NAME, m.draw(), m.SCALE, m.ALT, getattr(m,'PAD',12))
+missing=set(ANIM['illustrations'])-{n for n,_ in animated}
+assert not missing, f'animation.json names illustrations the exporter never drew: {sorted(missing)}'
 json.dump([{"name":n,"width":w,"height":h,"alt":a,"dark":f"/illustrations/dark/{n}.svg","light":f"/illustrations/light/{n}.svg"} for n,w,h,a in manifest],open(OUT+'manifest.json','w'),indent=2,ensure_ascii=False)
-print(len(manifest))
+print(len(manifest), 'illustrations;', len(animated), 'animated:', ', '.join(f'{n} {t}ms' for n,t in animated))

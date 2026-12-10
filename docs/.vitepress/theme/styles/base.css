@@ -165,3 +165,15 @@ html:not(.dark) .eo-only-dark, html.dark .eo-only-light { display: none !importa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Animated illustrations (AnimatedFigure): each build step rises into place once, then the
+   promotion arc (if any) lands. Steps come from the generator; timing defaults are here and
+   per-illustration overrides sit inline on the <svg> (tools/illustrations/animation.json).
+   The generator refuses any total of 5s or more, and nothing loops, so no pause control is
+   needed (WCAG 2.2.2). The homepage hero runs about 3.6s. */
+.eo-anim { --eo-anim-step: 700ms; --eo-anim-stagger: 140ms; --eo-anim-rise: 14px; --eo-anim-arc: 1000ms; }
+.eo-anim .s { animation: eo-build var(--eo-anim-step) cubic-bezier(0.25, 0.7, 0.25, 1) both; animation-delay: calc(var(--i, 0) * var(--eo-anim-stagger)); }
+.eo-anim .arc { animation: eo-arc var(--eo-anim-arc) cubic-bezier(0.25, 0.7, 0.25, 1) both; animation-delay: calc(var(--n, 0) * var(--eo-anim-stagger) + var(--eo-anim-step) * 0.9); }
+@keyframes eo-build { from { opacity: 0; transform: translateY(var(--eo-anim-rise)); } to { opacity: 1; transform: none; } }
+@keyframes eo-arc { from { opacity: 0; transform: translate(12px, 6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .eo-anim .s, .eo-anim .arc { animation: none; } }

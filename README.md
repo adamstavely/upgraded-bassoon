@@ -37,6 +37,7 @@ Set these as environment variables at build time:
 - **Code groups with file icons** (`::: code-group`, `vitepress-plugin-group-icons`). Example: RFC-014's example policy.
 - **Content tabs** (`:::tabs` with `== Label`, `vitepress-plugin-tabs`) for prose and code side by side. Keep each label to one word: the plugin builds element ids from it, and a space makes the tab's `aria-controls` invalid. Example: the evidence pane's "Add it to your app".
 - **Acronym tooltips** (`markdown-it-abbr`). Acronyms are defined once in `docs/.vitepress/glossary.ts` and apply to every page.
+- **Hero animations**: hero illustrations build themselves in once on load (about 3.6 seconds on the homepage, 1 to 1.5 seconds elsewhere), and stay still under reduced motion. Which ones animate, and their timing, is set in `tools/illustrations/animation.json`.
 - **Footnotes** (`markdown-it-footnote`): `text[^id]` and `[^id]: note`. Example: the 80 / 15 / 5 post.
 - **llms.txt**: `/llms.txt` and `/llms-full.txt` are written at build time (`vitepress-plugin-llms`) so AI assistants can read the site.
 - Learn **sidebar**, dark default with a light **appearance toggle**, clean URLs, lazy images, page descriptions from each page's lede for search and link previews.
@@ -55,7 +56,8 @@ docs/                       content (srcDir)
     data/*.data.ts          content loaders for listings
     styles/                 base utilities, header and sidebar chrome, article typography
 tokens/                     design tokens (edit build.py, then npm run tokens)
-tools/illustrations/        illustration generator (npm run illustrations)
+tools/illustrations/        illustration generator (npm run illustrations); new.py starts a new one
+.claude/skills/             Claude Code skill: new-illustration
 ```
 
 ### Layouts
