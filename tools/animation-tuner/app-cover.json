@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "title": "DOAE Animation Tuner",
+  "asset": "public/toolcraft/cover.png",
+  "generation": {
+    "kind": "app-composition",
+    "source": "src/app/app-composition.tsx",
+    "state": "app-cover-state.json",
+    "description": "Actual app result: Hero: Scene, dark drawing, site timing, held at 4.0 s on the playback timeline after the build completes; 16:9 output capture, no editor UI."
+  }
+}

@@ -53,6 +53,7 @@ Each `I.step(n)` starts build step n. Shapes drawn after it rise into place toge
 - Tell a story with the order: foundation first, then what stands on it, then the detail that makes the point.
 - Gaps in step numbers are pauses. Drawing order and step order can differ (the hero draws the tower early for depth but gives it step 14).
 - Timing lives in `tools/illustrations/animation.json`: the site-wide defaults and per-illustration overrides (`step`, `stagger`, `rise`, `arc`). The exporter refuses any build-up of 5 seconds or longer (WCAG 2.2.2), and the site turns animation off under `prefers-reduced-motion`.
+- To tune by eye, run the animation tuner (`cd tools/animation-tuner && npm install && npm run dev`). Pick the illustration, scrub the timeline, adjust step, stagger, rise and arc, then **Copy settings** and paste the entry into `animation.json`. `npm run illustrations` refreshes the tuner's data.
 - The homepage hero runs about 3.6 s; concept and project heroes about 1 to 1.5 s. Stay in that range.
 
 ## 5. Check

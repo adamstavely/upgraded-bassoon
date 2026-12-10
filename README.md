@@ -57,6 +57,7 @@ docs/                       content (srcDir)
     styles/                 base utilities, header and sidebar chrome, article typography
 tokens/                     design tokens (edit build.py, then npm run tokens)
 tools/illustrations/        illustration generator (npm run illustrations); new.py starts a new one
+tools/animation-tuner/      Toolcraft app to preview and tune hero animations (cd there, npm install, npm run dev)
 .claude/skills/             Claude Code skill: new-illustration
 ```
 
