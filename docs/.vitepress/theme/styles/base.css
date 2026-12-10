@@ -165,3 +165,11 @@ html:not(.dark) .eo-only-dark, html.dark .eo-only-light { display: none !importa
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Animated illustrations (AnimatedFigure): each build step rises into place once, about 2.6s in all.
+   Under 5 seconds and never looping, so no pause control is needed (WCAG 2.2.2). */
+.eo-anim .s { animation: eo-build 550ms cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 110ms); }
+.eo-anim .arc { animation: eo-arc 600ms cubic-bezier(0.2, 0.8, 0.2, 1) 2000ms both; }
+@keyframes eo-build { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes eo-arc { from { opacity: 0; transform: translate(12px, 6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .eo-anim .s, .eo-anim .arc { animation: none; } }

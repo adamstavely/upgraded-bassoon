@@ -25,6 +25,16 @@ def fix_tag(m):
     if name=='polygon' and 'fill="#C4B5FD"' in t and 'stroke=' not in t: t=t.replace('fill="#C4B5FD"','fill="#8B6FE8"')
     return t
 manifest=[]
+def export_animated(name, I, s, label, pad=12):
+    """An inline-ready variant whose pieces are grouped by build step for CSS animation.
+    Written as <name>-animated.svg, not listed in the manifest. Uses aria-label rather than
+    <title id>, so two copies (dark and light) can sit in one page without duplicate ids."""
+    w,h,mx,my=I.render(s,0,0)
+    body,_=I.svg(s,-mx+pad,-my+pad,groups=True)
+    W,H=int(w+2*pad+0.5),int(h+2*pad+0.5)
+    def wrap(b): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}" class="eo-anim">{b}</svg>\n'
+    open(OUT+'dark/'+name+'-animated.svg','w').write(wrap(body))
+    open(OUT+'light/'+name+'-animated.svg','w').write(wrap(TAG.sub(fix_tag,body)))
 def export(name, I, s, label, pad=12):
     w,h,mx,my=I.render(s,0,0)
     body,_=I.svg(s,-mx+pad,-my+pad)
@@ -35,6 +45,7 @@ def export(name, I, s, label, pad=12):
     manifest.append((name,W,H,label))
 # --- scenes from the cover world
 export('hero-scene', world(3,promote=True), 34, 'Isometric blueprint of the whole model: shared foundation, SuperApps, Workbench tools with one promoted, and the edge tower')
+export_animated('hero-scene', world(3,promote=True), 34, 'Isometric blueprint of the whole model: shared foundation, SuperApps, Workbench tools with one promoted, and the edge tower')
 export('stage-0-foundation', world(0,tiles=True), 34, 'The shared foundation with four modules and dashed outlines of what will be built')
 export('stage-1-superapps', world(1), 34, 'SuperApps built on the shared foundation; Workbench and edge still outlined')
 export('stage-2-workbench', world(2), 34, 'SuperApps and Workbench tools on the shared foundation; edge still outlined')

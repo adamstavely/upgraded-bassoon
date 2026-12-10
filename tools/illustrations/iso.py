@@ -7,12 +7,17 @@ class Scene:
     def add(self, svgfn): self.items.append(svgfn)
 def proj(x,y,z,s): return ((x-y)*s*COS, (x+y)*s*0.5 - z*s)
 class Iso:
-    def __init__(self): self.polys=[]; self.raw=[]; self.anchors={}
-    def poly(self, pts3, **attr): self.polys.append(('poly',pts3,attr))
-    def line(self, a3, b3, **attr): self.polys.append(('line',[a3,b3],attr))
-    def circ(self, c3, r, **attr): self.polys.append(('circ',[c3],dict(attr,r=r)))
-    def ell(self, c3, rx, ry, **attr): self.polys.append(('ell',[c3],dict(attr,rx=rx,ry=ry)))
-    def path_q(self, a3, b3, lift, **attr): self.polys.append(('q',[a3,b3],dict(attr,lift=lift)))
+    def __init__(self): self.polys=[]; self.raw=[]; self.anchors={}; self.cur=None
+    # Animation steps: everything drawn after step(n) belongs to build step n. svg(groups=True)
+    # wraps each run of one step in <g class="s" style="--i:n">; without it the output is unchanged.
+    # Step numbers double as timing: the page staggers each step by --i x 110ms.
+    def step(self, n): self.cur=n
+    def _g(self, attr): return dict(attr, _g=self.cur)
+    def poly(self, pts3, **attr): self.polys.append(('poly',pts3,self._g(attr)))
+    def line(self, a3, b3, **attr): self.polys.append(('line',[a3,b3],self._g(attr)))
+    def circ(self, c3, r, **attr): self.polys.append(('circ',[c3],self._g(dict(attr,r=r))))
+    def ell(self, c3, rx, ry, **attr): self.polys.append(('ell',[c3],self._g(dict(attr,rx=rx,ry=ry))))
+    def path_q(self, a3, b3, lift, **attr): self.polys.append(('q',[a3,b3],self._g(dict(attr,lift=lift))))
     def anchor(self, name, p3): self.anchors[name]=p3
     def box(self,x0,x1,y0,y1,z0,z1,top,left,right,stroke="rgba(255,255,255,0.35)",sw=1.2,dash=None):
         T=[(x0,y0,z1),(x1,y0,z1),(x1,y1,z1),(x0,y1,z1)]
@@ -31,10 +36,16 @@ class Iso:
         xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
         w=max(xs)-min(xs); h=max(ys)-min(ys)
         return w,h,min(xs),min(ys)
-    def svg(self, s, dx, dy):
+    def svg(self, s, dx, dy, groups=False):
         P=lambda q:(proj(*q,s)[0]+dx, proj(*q,s)[1]+dy)
-        out=[]
+        out=[]; open_g=None
         for k,p,a in self.polys:
+            if groups and a.get('_g')!=open_g:
+                if open_g is not None: out.append('</g>')
+                open_g=a.get('_g')
+                if open_g is not None:
+                    cls='s arc' if open_g=='arc' else 's'
+                    out.append(f'<g class="{cls}"' + ('' if open_g=='arc' else f' style="--i:{open_g}"') + '>')
             st=f' stroke="{a.get("stroke","none")}" stroke-width="{a.get("sw",1.2)}"' if a.get("stroke") else ''
             if a.get("dash"): st+=f' stroke-dasharray="{a["dash"]}"'
             if k=='poly':
@@ -49,6 +60,7 @@ class Iso:
                 (x1,y1),(x2,y2)=map(P,p); mx=(x1+x2)/2; my=min(y1,y2)-a['lift']
                 out.append(f'<path d="M{x1:.1f} {y1:.1f} Q{mx:.1f} {my:.1f} {x2:.1f} {y2-6:.1f}" fill="none" stroke="{a["stroke"]}" stroke-width="2.5" stroke-dasharray="6 5"/>')
                 out.append(f'<polygon points="{x2-8:.1f},{y2-20:.1f} {x2:.1f},{y2-4:.1f} {x2+8:.1f},{y2-20:.1f}" fill="{a["stroke"]}"/>')
+        if groups and open_g is not None: out.append('</g>')
         anch={k:P(v) for k,v in self.anchors.items()}
         return "".join(out), anch
 
@@ -57,6 +69,7 @@ SA_TOP="#86ABFF"
 def world(stage, tiles=False, promote=False, prims=False):
     """stage: 0 foundation, 1 SuperApps, 2 Workbench, 3 edge"""
     I=Iso(); zb=0.6
+    I.step(0)  # foundation
     I.box(0,10,0,10,0,0.6,"rgba(91,140,255,0.10)","rgba(91,140,255,0.20)","rgba(91,140,255,0.14)",stroke=C80,sw=1.5)
     for i in range(1,10):
         I.line((i,0,0.6),(i,10,0.6),stroke="rgba(91,140,255,0.22)",sw=1)
@@ -71,6 +84,7 @@ def world(stage, tiles=False, promote=False, prims=False):
         I.anchor('prims',(9.7,6.0,0.8))
     I.anchor('base',(10,6.0,0.3))
     # SuperApps
+    I.step(3)  # SuperApps
     if stage>=1:
         I.box(0.6,5.8,0.6,9.4,zb,zb+2.6,SA_TOP,C80,"#3F6FE0")
         for (ya,yb) in [(1.2,3.6),(4.0,6.4),(6.8,9.0)]:
@@ -78,7 +92,8 @@ def world(stage, tiles=False, promote=False, prims=False):
     else:
         I.ghost(0.6,5.8,0.6,9.4,zb,zb+2.6)
     I.anchor('sa',(5.8,0.6,zb+2.0))
-    # tower
+    # tower: drawn here for depth, but it rises last
+    I.step(14)
     if stage>=3:
         I.ell((8.6,1.2,zb),80,40,fill="rgba(245,247,255,0.16)")
         I.box(8.2,9.0,0.8,1.6,zb,zb+5.4,"#FFFFFF","#EEF1F8","#C9D0DE",stroke="rgba(255,255,255,0.9)")
@@ -95,11 +110,13 @@ def world(stage, tiles=False, promote=False, prims=False):
         for y in (3.8,5.2,6.6,8.0):
             cubes.append((x,y,hs[k])); k+=1
     cubes.sort(key=lambda c:c[0]+c[1])
-    for x,y,h in cubes:
+    for n,(x,y,h) in enumerate(cubes):
+        I.step(5+n)  # Workbench tools, one after another
         if stage>=2: I.box(x,x+1,y,y+1,zb,zb+h,"#E4DCFE",C15,"#A895F0",stroke="rgba(255,255,255,0.45)")
         else: I.ghost(x,x+1,y,y+1,zb,zb+h)
     I.anchor('wb',(8.9,6.1,zb+1.1))
     if promote:
+        I.step('arc')
         I.path_q((7.0,4.3,zb+1.0),(4.6,5.2,zb+2.6),70,stroke=C15)
     return I
 

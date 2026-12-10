@@ -2,6 +2,7 @@
 // The hero row used by every page: eyebrow, h1, lede, optional illustration on the right.
 import { withBase } from 'vitepress'
 import IsoFigure from './IsoFigure.vue'
+import AnimatedFigure from './AnimatedFigure.vue'
 defineProps<{
   eyebrow?: string
   title: string
@@ -10,6 +11,8 @@ defineProps<{
   back?: { text: string; link: string }
   size?: 'xl' | 'l'
   tone?: 'accent' | 'violet'
+  /** Build the illustration in on load (needs a <name>-animated.svg from the generator). */
+  animated?: boolean
 }>()
 </script>
 
@@ -25,7 +28,10 @@ defineProps<{
         <p v-if="lede" class="eo-lede">{{ lede }}</p>
         <slot />
       </div>
-      <div v-if="illustration" class="figure"><IsoFigure :name="illustration" eager /></div>
+      <div v-if="illustration" class="figure">
+        <AnimatedFigure v-if="animated" :name="illustration" />
+        <IsoFigure v-else :name="illustration" eager />
+      </div>
     </div>
   </div>
 </template>
