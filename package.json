@@ -1,0 +1,20 @@
+{
+  "name": "engineering-in-the-open",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "tokens": "python3 tokens/build.py",
+    "illustrations": "python3 tools/illustrations/export.py && python3 tools/illustrations/deep2d.py"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/inter-tight": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "medium-zoom": "^1.1.2",
+    "vitepress": "^1.6.0",
+    "vue": "^3.5.0"
+  }
+}

@@ -1,0 +1,306 @@
+[
+  {
+    "name": "hero-scene",
+    "width": 616,
+    "height": 469,
+    "alt": "Isometric blueprint of the whole model: shared foundation, SuperApps, Workbench tools with one promoted, and the edge tower",
+    "dark": "/illustrations/dark/hero-scene.svg",
+    "light": "/illustrations/light/hero-scene.svg"
+  },
+  {
+    "name": "stage-0-foundation",
+    "width": 613,
+    "height": 452,
+    "alt": "The shared foundation with four modules and dashed outlines of what will be built",
+    "dark": "/illustrations/dark/stage-0-foundation.svg",
+    "light": "/illustrations/light/stage-0-foundation.svg"
+  },
+  {
+    "name": "stage-1-superapps",
+    "width": 613,
+    "height": 452,
+    "alt": "SuperApps built on the shared foundation; Workbench and edge still outlined",
+    "dark": "/illustrations/dark/stage-1-superapps.svg",
+    "light": "/illustrations/light/stage-1-superapps.svg"
+  },
+  {
+    "name": "stage-2-workbench",
+    "width": 613,
+    "height": 452,
+    "alt": "SuperApps and Workbench tools on the shared foundation; edge still outlined",
+    "dark": "/illustrations/dark/stage-2-workbench.svg",
+    "light": "/illustrations/light/stage-2-workbench.svg"
+  },
+  {
+    "name": "stage-3-edge",
+    "width": 616,
+    "height": 469,
+    "alt": "The complete scene with the edge tower reaching past the frame",
+    "dark": "/illustrations/dark/stage-3-edge.svg",
+    "light": "/illustrations/light/stage-3-edge.svg"
+  },
+  {
+    "name": "shared-building-blocks",
+    "width": 613,
+    "height": 466,
+    "alt": "SuperApps and Workbench tools on one layer of shared building blocks, with a tool promoted into the SuperApps",
+    "dark": "/illustrations/dark/shared-building-blocks.svg",
+    "light": "/illustrations/light/shared-building-blocks.svg"
+  },
+  {
+    "name": "logo-cube",
+    "width": 46,
+    "height": 52,
+    "alt": "Engineering in the Open",
+    "dark": "/illustrations/dark/logo-cube.svg",
+    "light": "/illustrations/light/logo-cube.svg"
+  },
+  {
+    "name": "concept-mission-engineering",
+    "width": 157,
+    "height": 110,
+    "alt": "A mission thread of capabilities leading to an outcome",
+    "dark": "/illustrations/dark/concept-mission-engineering.svg",
+    "light": "/illustrations/light/concept-mission-engineering.svg"
+  },
+  {
+    "name": "concept-80-15-5",
+    "width": 190,
+    "height": 146,
+    "alt": "SuperApps, Workbench tools and the edge on one foundation",
+    "dark": "/illustrations/dark/concept-80-15-5.svg",
+    "light": "/illustrations/light/concept-80-15-5.svg"
+  },
+  {
+    "name": "concept-superapps",
+    "width": 190,
+    "height": 146,
+    "alt": "A SuperApp holding four capability modules",
+    "dark": "/illustrations/dark/concept-superapps.svg",
+    "light": "/illustrations/light/concept-superapps.svg"
+  },
+  {
+    "name": "concept-mach",
+    "width": 190,
+    "height": 141,
+    "alt": "Composable capability platforms on a shared foundation",
+    "dark": "/illustrations/dark/concept-mach.svg",
+    "light": "/illustrations/light/concept-mach.svg"
+  },
+  {
+    "name": "concept-deep-modules",
+    "width": 135,
+    "height": 142,
+    "alt": "A small interface on top of a large implementation",
+    "dark": "/illustrations/dark/concept-deep-modules.svg",
+    "light": "/illustrations/light/concept-deep-modules.svg"
+  },
+  {
+    "name": "concept-toolcraft",
+    "width": 163,
+    "height": 180,
+    "alt": "Layers SI builds on: a working app, building blocks and skills",
+    "dark": "/illustrations/dark/concept-toolcraft.svg",
+    "light": "/illustrations/light/concept-toolcraft.svg"
+  },
+  {
+    "name": "tier-80-superapps",
+    "width": 190,
+    "height": 146,
+    "alt": "The 80%: SuperApps",
+    "dark": "/illustrations/dark/tier-80-superapps.svg",
+    "light": "/illustrations/light/tier-80-superapps.svg"
+  },
+  {
+    "name": "tier-15-workbench",
+    "width": 190,
+    "height": 128,
+    "alt": "The 15%: Workbench tools",
+    "dark": "/illustrations/dark/tier-15-workbench.svg",
+    "light": "/illustrations/light/tier-15-workbench.svg"
+  },
+  {
+    "name": "tier-5-edge",
+    "width": 135,
+    "height": 128,
+    "alt": "The 5%: the edge",
+    "dark": "/illustrations/dark/tier-5-edge.svg",
+    "light": "/illustrations/light/tier-5-edge.svg"
+  },
+  {
+    "name": "project-mach1",
+    "width": 190,
+    "height": 141,
+    "alt": "Project MACH1: composable capability platforms",
+    "dark": "/illustrations/dark/project-mach1.svg",
+    "light": "/illustrations/light/project-mach1.svg"
+  },
+  {
+    "name": "project-stratos",
+    "width": 190,
+    "height": 149,
+    "alt": "Project Stratos: the experience layer over the platforms",
+    "dark": "/illustrations/dark/project-stratos.svg",
+    "light": "/illustrations/light/project-stratos.svg"
+  },
+  {
+    "name": "project-mission-control",
+    "width": 121,
+    "height": 90,
+    "alt": "Project Mission Control: a steady cadence of delivery",
+    "dark": "/illustrations/dark/project-mission-control.svg",
+    "light": "/illustrations/light/project-mission-control.svg"
+  },
+  {
+    "name": "superapp-before",
+    "width": 344,
+    "height": 240,
+    "alt": "Today: separate apps, each with its own base, and people jumping between them",
+    "dark": "/illustrations/dark/superapp-before.svg",
+    "light": "/illustrations/light/superapp-before.svg"
+  },
+  {
+    "name": "superapp-after",
+    "width": 440,
+    "height": 310,
+    "alt": "A SuperApp: one shell on a shared foundation with many capability modules",
+    "dark": "/illustrations/dark/superapp-after.svg",
+    "light": "/illustrations/light/superapp-after.svg"
+  },
+  {
+    "name": "superapp-anatomy",
+    "width": 384,
+    "height": 551,
+    "alt": "Exploded view of a SuperApp: shell, capability modules, capability platforms, shared data plane",
+    "dark": "/illustrations/dark/superapp-anatomy.svg",
+    "light": "/illustrations/light/superapp-anatomy.svg"
+  },
+  {
+    "name": "toolcraft-layers",
+    "width": 315,
+    "height": 366,
+    "alt": "What SI builds on: a working app, domain building blocks, and embedded skills and rules",
+    "dark": "/illustrations/dark/toolcraft-layers.svg",
+    "light": "/illustrations/light/toolcraft-layers.svg"
+  },
+  {
+    "name": "toolcraft-tool",
+    "width": 284,
+    "height": 222,
+    "alt": "A finished Workbench tool standing on the shared foundation",
+    "dark": "/illustrations/dark/toolcraft-tool.svg",
+    "light": "/illustrations/light/toolcraft-tool.svg"
+  },
+  {
+    "name": "edge-on-foundation",
+    "width": 266,
+    "height": 332,
+    "alt": "The edge: a tower standing on the shared foundation, reaching beyond it",
+    "dark": "/illustrations/dark/edge-on-foundation.svg",
+    "light": "/illustrations/light/edge-on-foundation.svg"
+  },
+  {
+    "name": "matrix-tool-data",
+    "width": 232,
+    "height": 166,
+    "alt": "Capability delivered: a tool on its data",
+    "dark": "/illustrations/dark/matrix-tool-data.svg",
+    "light": "/illustrations/light/matrix-tool-data.svg"
+  },
+  {
+    "name": "matrix-tool-no-data",
+    "width": 232,
+    "height": 186,
+    "alt": "An empty shell: a tool with no data",
+    "dark": "/illustrations/dark/matrix-tool-no-data.svg",
+    "light": "/illustrations/light/matrix-tool-no-data.svg"
+  },
+  {
+    "name": "matrix-no-tool-data",
+    "width": 232,
+    "height": 166,
+    "alt": "Locked value: data with no tool",
+    "dark": "/illustrations/dark/matrix-no-tool-data.svg",
+    "light": "/illustrations/light/matrix-no-tool-data.svg"
+  },
+  {
+    "name": "matrix-no-tool-no-data",
+    "width": 232,
+    "height": 186,
+    "alt": "Nothing to work with",
+    "dark": "/illustrations/dark/matrix-no-tool-no-data.svg",
+    "light": "/illustrations/light/matrix-no-tool-no-data.svg"
+  },
+  {
+    "name": "promotion-steps",
+    "width": 990,
+    "height": 157,
+    "alt": "Eight rising steps: four user-owned steps in the 15%, then four product-owned steps into the 80%",
+    "dark": "/illustrations/dark/promotion-steps.svg",
+    "light": "/illustrations/light/promotion-steps.svg"
+  },
+  {
+    "name": "tenets-gates",
+    "width": 919,
+    "height": 588,
+    "alt": "A path from an idea through five red gates, one per Stratos tenet, to a SuperApp in the user’s hands",
+    "dark": "/illustrations/dark/tenets-gates.svg",
+    "light": "/illustrations/light/tenets-gates.svg"
+  },
+  {
+    "name": "edge-outcome-use",
+    "width": 39,
+    "height": 78,
+    "alt": "Use it",
+    "dark": "/illustrations/dark/edge-outcome-use.svg",
+    "light": "/illustrations/light/edge-outcome-use.svg"
+  },
+  {
+    "name": "edge-outcome-scale",
+    "width": 84,
+    "height": 72,
+    "alt": "Scale it",
+    "dark": "/illustrations/dark/edge-outcome-scale.svg",
+    "light": "/illustrations/light/edge-outcome-scale.svg"
+  },
+  {
+    "name": "edge-outcome-harvest",
+    "width": 53,
+    "height": 60,
+    "alt": "Harvest it",
+    "dark": "/illustrations/dark/edge-outcome-harvest.svg",
+    "light": "/illustrations/light/edge-outcome-harvest.svg"
+  },
+  {
+    "name": "edge-outcome-stop",
+    "width": 53,
+    "height": 60,
+    "alt": "Stop it",
+    "dark": "/illustrations/dark/edge-outcome-stop.svg",
+    "light": "/illustrations/light/edge-outcome-stop.svg"
+  },
+  {
+    "name": "project-design",
+    "width": 190,
+    "height": 176,
+    "alt": "Designing in the open: wireframes, a prototype layer and a finished design, stacked on the shared foundation",
+    "dark": "/illustrations/dark/project-design.svg",
+    "light": "/illustrations/light/project-design.svg"
+  },
+  {
+    "name": "design-component",
+    "width": 190,
+    "height": 126,
+    "alt": "A library of web components: shared blocks that every SuperApp and Workbench tool uses",
+    "dark": "/illustrations/dark/design-component.svg",
+    "light": "/illustrations/light/design-component.svg"
+  },
+  {
+    "name": "deep-vs-shallow",
+    "width": 640,
+    "height": 300,
+    "alt": "A deep module has a narrow interface over a large implementation; a shallow module has a wide interface over a small one",
+    "dark": "/illustrations/dark/deep-vs-shallow.svg",
+    "light": "/illustrations/light/deep-vs-shallow.svg"
+  }
+]

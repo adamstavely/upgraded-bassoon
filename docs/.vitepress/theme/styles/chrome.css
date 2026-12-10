@@ -1,0 +1,99 @@
+/* Restyles the default theme's header, sidebar, outline, doc footer and search to match the mock-ups. */
+
+/* Header */
+.VPNav, .VPLocalNav, .VPNavBar, .VPNavBar.has-sidebar .content, .VPNavBar .content-body, .VPNavBar.has-sidebar .title { background: transparent !important; }
+.VPNav { backdrop-filter: blur(10px); background: color-mix(in srgb, var(--eo-color-bg) 78%, transparent) !important; }
+.VPNavBar .divider { display: none; }
+.VPNavBar .wrapper { padding: 0 var(--eo-layout-gutter) !important; }
+.VPNavBar .container { max-width: var(--eo-layout-max-width) !important; border-bottom: 1px solid var(--eo-color-line-soft); position: relative; box-sizing: border-box; }
+@media (min-width: 960px) { .VPNavBar .container { padding: 0 var(--eo-layout-gutter); } }
+/* Same header on pages with a sidebar: the default theme would pin the title over the sidebar. */
+.VPNavBar.has-sidebar .title { position: static !important; width: auto !important; padding: 0 !important; border-bottom: 0 !important; background: transparent !important; }
+.VPNavBar .title { padding: 0 !important; }
+.VPNavBar.has-sidebar .content { padding-left: 0 !important; padding-right: 0 !important; }
+.VPNavBar.has-sidebar .content-body { column-gap: 0; }
+.VPNavBarTitle .title { font-family: var(--eo-font-display); font-size: 20px; font-weight: 600; letter-spacing: -0.02em; gap: 12px; color: var(--eo-color-text); border-bottom: 0 !important; }
+.VPNavBarTitle .logo { height: 30px; width: 30px; margin-right: 0; }
+.VPNavBarMenuLink { font-size: 15px !important; font-weight: 400 !important; color: var(--eo-color-text-soft) !important; padding: 0 12px !important; }
+.VPNavBarMenuLink:hover { color: var(--eo-color-text) !important; }
+.VPNavBarMenuLink.active { color: var(--eo-color-text) !important; font-weight: 600 !important; }
+.VPNavBarSearch { padding-left: 16px !important; }
+.VPNavBarSearch .DocSearch-Button { border-radius: var(--eo-radius-pill); background: transparent; border: 1px solid var(--eo-color-line); }
+.VPNavBarSearch .DocSearch-Button:hover { border-color: var(--eo-color-tier-80); }
+.eo-btn--nav { font-size: 15px; padding: 12px 20px; margin-left: 16px; }
+@media (max-width: 767px) { .eo-btn--nav { display: none; } .VPNavBar .wrapper { padding: 0 24px !important; } }
+@media (min-width: 768px) and (max-width: 1100px) { .VPNavBarMenuLink { padding: 0 8px !important; font-size: 14px !important; } .eo-btn--nav { padding: 10px 16px; margin-left: 8px; } }
+.VPNavScreen { background: var(--eo-color-bg) !important; }
+
+/* Mobile local nav ("Menu" / "On this page" bar) */
+.VPLocalNav { border-bottom: 1px solid var(--eo-color-line-soft) !important; backdrop-filter: blur(10px); background: color-mix(in srgb, var(--eo-color-bg) 85%, transparent) !important; }
+
+/* Sidebar */
+.VPSidebar { background: transparent !important; }
+@media (max-width: 959px) { .VPSidebar { background: var(--eo-color-bg) !important; } }
+@media (min-width: 960px) {
+  .VPSidebar { padding-top: calc(var(--vp-nav-height) + 40px) !important; }
+}
+.VPSidebar .curtain { display: none; }
+.VPSidebarItem.level-0 > .item > .link > .text,
+.VPSidebarItem.level-0 > .item > .text {
+  font-family: var(--eo-font-mono);
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--eo-color-text-mute) !important;
+}
+.VPSidebarItem.level-1 .item { padding: 0 !important; }
+.VPSidebarItem.level-1 .link { padding: 10px 14px; border-radius: var(--eo-radius-s); margin: 2px 0; }
+.VPSidebarItem.level-1 .text { font-size: 15px !important; color: var(--eo-color-text-soft) !important; padding: 0 !important; }
+.VPSidebarItem.level-1 .link:hover .text { color: var(--eo-color-text) !important; }
+.VPSidebarItem.level-1.is-active .link { background: var(--eo-color-accent-wash); }
+.VPSidebarItem.level-1.is-active .text { color: var(--eo-color-text) !important; font-weight: 600 !important; }
+.VPSidebarItem .indicator { display: none; }
+.VPSidebarItem.level-0 .items { border-left: 0 !important; padding-left: 0 !important; }
+
+/* Outline ("On this page") */
+.VPDocAsideOutline .outline-title {
+  font-family: var(--eo-font-mono) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--eo-color-text-mute) !important;
+}
+.VPDocAsideOutline .content { border-left: 1px solid var(--eo-color-line) !important; }
+.VPDocAsideOutline .outline-marker { background: var(--eo-color-tier-80) !important; width: 2px !important; left: -1px !important; }
+.VPDocOutlineItem .outline-link { font-size: 14px !important; color: var(--eo-color-text-soft) !important; line-height: 1.5 !important; padding: 4px 0 !important; }
+.VPDocOutlineItem .outline-link:hover, .VPDocOutlineItem .outline-link.active { color: var(--eo-color-text) !important; }
+.VPDocOutlineItem .outline-link.active { font-weight: 600; }
+.VPDocAside .spacer { display: none; }
+.VPDoc .aside-curtain { background: linear-gradient(transparent, var(--eo-color-bg) 70%) !important; }
+
+/* Doc footer: edit link, last updated */
+.VPDocFooter { margin-top: 56px !important; }
+.VPDocFooter .edit-info { border-top: 1px solid var(--eo-color-line); padding-top: 20px !important; }
+.VPDocFooter .edit-link-button, .VPLastUpdated, .VPLastUpdated * {
+  font-family: var(--eo-font-mono) !important;
+  font-size: 12px !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 400 !important;
+}
+.VPDocFooter .edit-link-button { color: var(--eo-color-tier-80-text) !important; }
+.VPLastUpdated { color: var(--eo-color-text-mute) !important; }
+
+/* The default footer is replaced by SiteFooter */
+.VPFooter { display: none !important; }
+.Layout > .eo-footer, .eo-footer { width: 100%; }
+@media (min-width: 960px) {
+  .VPContent.has-sidebar ~ .eo-footer { padding-left: 0; }
+}
+
+/* Local search modal */
+.VPLocalSearchBox .shell { background: var(--eo-color-bg) !important; border: 1px solid var(--eo-color-line); border-radius: var(--eo-radius-xl) !important; }
+.VPLocalSearchBox .result { border-radius: var(--eo-radius-m) !important; }
+.VPLocalSearchBox .result.selected { border-color: var(--eo-color-tier-80) !important; }
+
+/* Mobile appearance switch and back-to-top */
+.VPSwitchAppearance { background: var(--eo-color-track) !important; border-color: var(--eo-color-line) !important; }
