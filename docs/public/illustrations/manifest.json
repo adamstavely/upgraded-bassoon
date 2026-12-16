@@ -344,6 +344,14 @@
     "light": "/illustrations/light/principle-coupled.svg"
   },
   {
+    "name": "project-mach1-architecture",
+    "width": 190,
+    "height": 346,
+    "alt": "Five layers stacked above a foundation grid: a layer of blue platform blocks, a violet layer, a row of red gates, and a row of screens on top.",
+    "dark": "/illustrations/dark/project-mach1-architecture.svg",
+    "light": "/illustrations/light/project-mach1-architecture.svg"
+  },
+  {
     "name": "deep-vs-shallow",
     "width": 640,
     "height": 300,

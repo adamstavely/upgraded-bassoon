@@ -6,6 +6,7 @@ import { useData, withBase } from 'vitepress'
 import LensToggle from '../components/LensToggle.vue'
 import { data as concepts } from '../data/concepts.data'
 import { formatDay } from '../composables/format'
+import { SEQUENCE } from '../mach1/data'
 
 const { frontmatter: fm, page, theme } = useData()
 const type = computed(() => fm.value.pageType as string)
@@ -30,6 +31,10 @@ function submit(e: Event, msg: string) {
   }
 }
 const commentsOpen = computed(() => fm.value.kind === 'RFC' && fm.value.commentsClose && +new Date(fm.value.commentsClose) > Date.now())
+// MACH1 architecture: previous and next through the section's reading order.
+const archIdx = computed(() => SEQUENCE.findIndex((s) => s.link.replace(/\/$/, '/index') === '/' + page.value.relativePath.replace(/\.md$/, '').replace(/\[flow\]$/, fm.value.flow ?? '')))
+const archPrev = computed(() => SEQUENCE[archIdx.value - 1])
+const archNext = computed(() => SEQUENCE[archIdx.value + 1])
 const relHref = (l: string) => (l.startsWith('/') ? withBase(l) : l)
 </script>
 
@@ -49,6 +54,17 @@ const relHref = (l: string) => (l.startsWith('/') ? withBase(l) : l)
         </a>
       </nav>
     </template>
+
+    <!-- MACH1 architecture -->
+    <nav v-else-if="type === 'architecture' && archIdx >= 0" class="eo-prevnext" aria-label="MACH1 architecture">
+      <a v-if="archPrev" class="eo-tile eo-tile--link" :href="withBase(archPrev.link)">
+        <span class="eo-mono mute">← Previous</span><span class="t">{{ archPrev.text }}</span>
+      </a>
+      <span v-else></span>
+      <a v-if="archNext" class="eo-tile eo-tile--link next" :href="withBase(archNext.link)">
+        <span class="eo-mono mute">Next →</span><span class="t">{{ archNext.text }}</span>
+      </a>
+    </nav>
 
     <!-- Post -->
     <template v-else-if="type === 'post'">

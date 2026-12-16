@@ -23,3 +23,9 @@ roadmap:   # sample content, replace with the real plan
   - { status: Next, when: "Q2 2027", text: "Wave 1 convergence: retire four duplicate services" }
   - { status: Later, when: "H2 2027", text: "SI orchestration layer generally available" }
 ---
+
+## The architecture
+
+MACH1’s target architecture, top to bottom: five layers, the platforms in each, every service, how data moves through each platform, and one analyst request traced end to end. [Start with the five layers](/open/mach1/architecture/).
+
+<Mach1Ways />

@@ -13,6 +13,7 @@
     "project-stratos": { "stagger": 220 },
     "project-mission-control": {},
     "project-design": {},
-    "design-component": { "stagger": 90 }
+    "design-component": { "stagger": 90 },
+    "project-mach1-architecture": { "stagger": 110 }
   }
 }

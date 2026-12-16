@@ -25,7 +25,7 @@ const SITE_TITLE = 'DOAE Engineering'
 
 // Layouts that render inside the default theme's doc layout, so they keep the
 // "On this page" outline, last updated stamp, edit link and doc footer.
-const DOC_LAYOUTS = ['concept', 'post', 'project', 'decision', 'design-work', 'design-component']
+const DOC_LAYOUTS = ['concept', 'post', 'project', 'decision', 'design-work', 'design-component', 'architecture']
 
 const INDEX_LAYOUTS = ['home-eo', 'learn-index', 'blog-index', 'open-index', 'design-index']
 
@@ -100,6 +100,18 @@ export default withMermaid(defineConfig({
   transformPageData(pageData, { siteConfig }) {
     const fm = pageData.frontmatter
     const pageType = fm.layout
+
+    // Generated pages (dynamic routes) take their title and description from their params.
+    if (pageData.params?.title) {
+      fm.title ??= pageData.params.title
+      pageData.title = fm.title
+    }
+    if (pageData.params?.description) fm.description ??= pageData.params.description
+    if (pageData.params?.flow) {
+      fm.flow ??= pageData.params.flow
+      fm.lede ??= pageData.params.description
+      fm.eyebrow ??= `Platform flow · ${pageData.params.group}`
+    }
 
     // Reading time: authored value wins, otherwise computed from the source.
     try {
