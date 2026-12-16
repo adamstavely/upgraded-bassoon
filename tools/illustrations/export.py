@@ -223,7 +223,7 @@ def oc(kind):
     return I
 for k,l in [('use','Use it'),('scale','Scale it'),('harvest','Harvest it'),('stop','Stop it')]: export(f'edge-outcome-{k}',oc(k),20,l,pad=4)
 
-# --- designing in the open
+# --- design studio
 def p_design():
     I=G(); base(I)
     I.box(0.8,5.2,0.8,5.2,0.4,0.7,"rgba(255,255,255,0.05)","rgba(255,255,255,0.10)","rgba(255,255,255,0.07)",stroke="rgba(255,255,255,0.5)")
@@ -236,7 +236,7 @@ def p_design():
     I.poly([(1.2,2.8,4.3),(4.8,2.8,4.3),(4.8,4.8,4.3),(1.2,4.8,4.3)],fill="rgba(255,255,255,0.2)",stroke="rgba(255,255,255,0.8)",sw=1)
     for (a,b) in [(0.8,5.2),(5.2,5.2),(5.2,0.8)]: I.line((a,b,0.7),(a,b,3.9),stroke="rgba(255,255,255,0.18)",sw=1,dash="3 6")
     return I
-export('project-design',p_design(),16,'Designing in the open: wireframes, a prototype layer and a finished design, stacked on the shared foundation')
+export('project-design',p_design(),16,'Design Studio: wireframes, a prototype layer and a finished design, stacked on the shared foundation')
 def d_component():
     I=G(); base(I)
     for (x0,y0,h,top) in sorted([(0.7,0.7,0.6,1),(2.4,0.7,0.6,1),(4.1,0.7,0.6,2),(0.7,2.4,1.2,1),(2.4,2.4,1.2,2),(4.1,2.4,0.6,1),(0.7,4.1,0.6,2),(2.4,4.1,0.6,1),(4.1,4.1,1.2,1)],key=lambda t:t[0]+t[1]):

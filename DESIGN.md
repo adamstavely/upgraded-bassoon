@@ -7,7 +7,7 @@ This is the design reference for the engineering site. It records every design t
 ## 1. Principles
 
 - **One story, told in blueprints.** Every illustration is an isometric blueprint of the same world: a shared foundation, blue SuperApps, violet Workbench tools and a white edge tower. Reuse the world; don't invent new visual metaphors.
-- **Eyebrow colors by section.** Building in the open uses `tier-80-text`; Designing in the open uses `tier-15-text`.
+- **Eyebrow colors by section.** Projects uses `tier-80-text`; Design Studio uses `tier-15-text`.
 - **Color means something.** Blue is the 80% (SuperApps, and the primary action). Violet is the 15% (the Workbench). White (dark slate in light mode) is the 5% (the edge). Red is reserved for the Stratos tenets and red lines. Don't use these colors decoratively.
 - **Quiet chrome, loud content.** Thin 1px borders, generous space, no shadows, no gradients on components. The only gradient is the page background glow.
 - **Everything has two readers.** Concept pages always offer a developer view and an end-user view.
@@ -178,7 +178,7 @@ A point `(x, y, z)` in world units maps to screen `((x - y) * s * 0.866, (x + y)
 | `logo-cube` | The logo | Header, favicon |
 | `concept-mission-engineering`, `concept-80-15-5`, `concept-superapps`, `concept-mach`, `concept-deep-modules`, `concept-toolcraft` | One glyph per concept | Concept tiles, concept heroes |
 | `tier-80-superapps`, `tier-15-workbench`, `tier-5-edge` | One glyph per tier | 80/15/5 tier cards |
-| `project-mach1`, `project-stratos`, `project-mission-control` | One glyph per project | Building in the open, project pages |
+| `project-mach1`, `project-stratos`, `project-mission-control` | One glyph per project | Projects, project pages |
 | `project-mach1-architecture` | Five layers stacked above the foundation: screens, gates, the violet SI layer, blue platforms | MACH1 architecture hub, hero (animated) |
 | `superapp-before`, `superapp-after` | Separate apps versus one shell | SuperApps |
 | `superapp-anatomy` | Exploded SuperApp layers | SuperApps, post |
@@ -189,7 +189,7 @@ A point `(x, y, z)` in world units maps to screen `((x - y) * s * 0.866, (x + y)
 | `matrix-tool-data` and three siblings | The tool and data 2×2 | Post |
 | `tenets-gates` | Five red gates on a path | Post, Stratos |
 | `deep-vs-shallow` | Ousterhout rectangles (2D, not isometric) | Deep modules |
-| `project-design` | Wireframe, prototype and finished layers stacked on the foundation | Designing in the open |
+| `project-design` | Wireframe, prototype and finished layers stacked on the foundation | Design Studio |
 | `design-component` | A grid of blue and violet component blocks | Component pages, library panel |
 | `principle-endure`, `principle-accountability`, `principle-human-centered`, `principle-tradecraft`, `principle-autonomy`, `principle-coupled` | One glyph per engineering principle | Engineering principles |
 

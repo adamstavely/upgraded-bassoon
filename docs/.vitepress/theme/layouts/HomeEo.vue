@@ -59,14 +59,14 @@ const latestDesign = design.items[0]
           </ul>
         </div>
         <div>
-          <SectionHead title="Building in the open" :link="{ text: 'Everything →', href: '/open/' }" />
+          <SectionHead title="Projects" :link="{ text: 'Everything →', href: '/open/' }" />
           <div class="eo-stack">
             <a v-for="p in projects" :key="p.url" :href="withBase(p.url)" class="eo-tile eo-tile--link mini">
               <span class="eo-mono" :class="p.slug === 'mission-control' ? 'eo-text-strong' : 'eo-eyebrow'">{{ p.title.replace(/^Project /, 'Project ') }} · {{ p.kicker }}</span>
               <span class="txt">{{ p.latestUpdate?.text ?? '[Latest update]' }}</span>
             </a>
             <a :href="withBase(latestDesign ? latestDesign.url : '/design/')" class="eo-tile eo-tile--link mini">
-              <span class="eo-mono eo-eyebrow">Designing in the open · research to components</span>
+              <span class="eo-mono eo-eyebrow">Design Studio · research to components</span>
               <span class="txt">{{ latestDesign ? `${latestDesign.type}: ${latestDesign.title}` : '[Latest research, test or prototype]' }}</span>
             </a>
           </div>

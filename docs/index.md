@@ -2,7 +2,7 @@
 layout: home-eo
 title: DOAE Engineering
 hero:
-  eyebrow: "Engineering · blog · building in the open · learn"
+  eyebrow: "Engineering · blog · projects · design · agile"
   title: "How we build, and why, out in the open."
   lede: "Field notes, decisions and the ideas behind them from the teams building our mission platforms. Read along as we build, and learn what each idea means for you, whether you write the code or use what we ship."
   illustration: hero-scene

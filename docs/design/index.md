@@ -1,8 +1,8 @@
 ---
 layout: design-index
-title: Designing in the open
+title: Design Studio
 hero:
-  eyebrow: "Designing in the open"
+  eyebrow: "Design Studio"
   title: "Design work, shared before it’s finished"
   lede: "Our design engineering team shares research, usability tests, mock-ups, prototypes, web components and interaction patterns here as the work happens, so you can weigh in while it’s still easy to change."
   illustration: project-design

@@ -17,7 +17,7 @@ docs/                       VitePress source (srcDir)
   .vitepress/config.ts      nav, sidebar, local search, footer
   .vitepress/theme/         extends the default theme; IsoFigure and CapabilityBar are done
   public/illustrations/     dark/ and light/ SVGs plus manifest.json (38 illustrations)
-  index.md, learn/, blog/, open/, design/   all page content, with frontmatter
+  index.md, learn/, agile/, blog/, open/, design/   all page content, with frontmatter
 ```
 
 **Mock-ups:** the design canvas "Engineering site: every page, ready for VitePress" (Claude artifact). It has 17 artboards, each 1440px wide. Treat the artboards as the visual spec and this folder as the content and token spec. Where they differ on content, this folder wins.
@@ -41,12 +41,14 @@ docs/                       VitePress source (srcDir)
 | `/learn/mach` | `docs/learn/mach.md` | `concept` | Learn: MACH architecture |
 | `/learn/deep-modules` | `docs/learn/deep-modules.md` | `concept` | Learn: Deep modules |
 | `/learn/toolcraft` | `docs/learn/toolcraft.md` | `concept` | Learn: Toolcraft |
-| `/blog/` | `docs/blog/index.md` | `blog-index` | Blog (index) |
+| `/agile/` | `docs/agile/index.md` | `agile-index` | Agile (index, content to come) |
+| `/blog/` | `docs/blog/index.md` | `agile-index` | Agile (index) | Hero, "What’s coming" topic tiles from `coming`, "In the meantime" panel from `meanwhile`, subscribe panel. Replace the topics with real pages as they're written. |
+| `blog-index` | Blog (index) |
 | `/blog/<yyyy-mm-slug>` | `docs/blog/*.md` | `post` | Blog post |
-| `/open/` | `docs/open/index.md` | `open-index` | Building in the open |
+| `/open/` | `docs/open/index.md` | `open-index` | Projects |
 | `/open/mach1`, `/open/stratos`, `/open/mission-control` | `docs/open/*.md` | `project` | Project detail (MACH1) |
 | `/open/decisions/<kind>-<nnn>-<slug>` | `docs/open/decisions/*.md` | `decision` | Decision / RFC detail |
-| `/design/` | `docs/design/index.md` | `design-index` | Designing in the open |
+| `/design/` | `docs/design/index.md` | `design-index` | Design Studio |
 | `/design/work/<yyyy-mm-slug>` | `docs/design/work/*.md` | `design-work` | Design work detail (usability test) |
 | `/design/components/<slug>`, `/design/patterns/<slug>` | `docs/design/components/*.md`, `docs/design/patterns/*.md` | `design-component` | Component detail (Evidence pane) |
 | any missing route | theme `not-found` slot | `NotFound` | 404 |
@@ -64,10 +66,10 @@ Register each in `theme/Layout.vue` and pick it by `frontmatter.layout`. Wrap th
 | `concept` | Any Learn: artboard | Two columns: sidebar (from config) and article. Hero row: eyebrow (`Concept · {readTime} min read`), h1, lede, `illustration`. Then the Markdown body. Then the lens section from `frontmatter.lenses`. Then previous and next by `order`, wrapping to `/learn/`. |
 | `blog-index` | Blog (index) | Hero, featured post (newest, or `featured: true`), topic filter chips from `topics`, post rows, pagination by `pageSize`. |
 | `post` | Blog post | Article with a sticky table of contents built from h2 anchors, author and date header, related concept tiles at the end. |
-| `open-index` | Building in the open | Three project panels (glyph, kicker, title, summary, pillars, latest update, follow link), "Open for comment" list, "Recent decisions" list, sessions panel. |
+| `open-index` | Projects | Three project panels (glyph, kicker, title, summary, pillars, latest update, follow link), "Open for comment" list, "Recent decisions" list, sessions panel. |
 | `project` | Project detail (MACH1) | Hero with the project glyph, pillars (with progress bars when `progress` is set), roadmap, decisions filtered by `project`, latest posts tagged with the project, aside with status and people. Stratos also renders `tenets` with the `tenets-gates` illustration. |
 | `decision` | Decision / RFC detail | Hero (`{kind}-{number:03}` eyebrow), Markdown body, aside with status, dates, author, deciders, project, related, and a comments section for RFCs. |
-| `design-index` | Designing in the open | Hero, type filter chips (from `types`), a grid of work cards from `design/work/*.md` plus components and patterns, newest first; "Join a session" from `sessions`; components and patterns panel with counts by status from the data loader; "How we share" from `principles`; subscribe panel. |
+| `design-index` | Design Studio | Hero, type filter chips (from `types`), a grid of work cards from `design/work/*.md` plus components and patterns, newest first; "Join a session" from `sessions`; components and patterns panel with counts by status from the data loader; "How we share" from `principles`; subscribe panel. |
 | `design-work` | Design work detail | One layout for research, usability tests, mock-ups and prototypes. Hero, `stats`, `gallery` (real screenshots or exported frames), Markdown body, `findings` with severity, a feedback form when `feedbackOpen`, and an aside with type, status, team, method, participants, project, related and the prototype link. Hide any block whose frontmatter is missing, so a mock-up post can be just a gallery and a paragraph. |
 | `design-component` | Component detail | For components and interaction patterns. Preview, Code and Accessibility tabs (real tablist), live preview of the web component, then the Markdown body, `props` table, `do` and `dont` panels, `related` and `changelog`; aside with status, version, owner, package, used in. |
 | `NotFound` | 404 | Ghost cube (`edge-outcome-stop`), three buttons. |

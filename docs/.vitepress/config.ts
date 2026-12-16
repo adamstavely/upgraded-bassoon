@@ -27,7 +27,7 @@ const SITE_TITLE = 'DOAE Engineering'
 // "On this page" outline, last updated stamp, edit link and doc footer.
 const DOC_LAYOUTS = ['concept', 'post', 'project', 'decision', 'design-work', 'design-component', 'architecture']
 
-const INDEX_LAYOUTS = ['home-eo', 'learn-index', 'blog-index', 'open-index', 'design-index']
+const INDEX_LAYOUTS = ['home-eo', 'learn-index', 'blog-index', 'open-index', 'design-index', 'agile-index']
 
 const WORDS_PER_MINUTE = 230
 
@@ -158,11 +158,11 @@ export default withMermaid(defineConfig({
     siteTitle: SITE_TITLE,
     logo: { dark: '/illustrations/dark/logo-cube.svg', light: '/illustrations/light/logo-cube.svg', alt: '' },
     nav: [
-      { text: 'Learn', link: '/learn/', activeMatch: '^/learn/' },
+      { text: 'Agile', link: '/agile/', activeMatch: '^/agile/' },
       { text: 'Principles', link: '/principles', activeMatch: '^/principles' },
       { text: 'Blog', link: '/blog/', activeMatch: '^/blog/' },
-      { text: 'Building in the open', link: '/open/', activeMatch: '^/open/' },
-      { text: 'Designing in the open', link: '/design/', activeMatch: '^/design/' }
+      { text: 'Projects', link: '/open/', activeMatch: '^/open/' },
+      { text: 'Design Studio', link: '/design/', activeMatch: '^/design/' }
     ],
     sidebar: {
       '/learn/': [

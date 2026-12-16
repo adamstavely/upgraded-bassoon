@@ -78,7 +78,7 @@ const relHref = (l: string) => (l.startsWith('/') ? withBase(l) : l)
             <span class="eo-mono eo-eyebrow">Concept</span><span class="t">{{ c!.navTitle }}</span>
           </a>
           <a class="eo-tile eo-tile--link" :href="withBase('/open/')">
-            <span class="eo-mono eo-text-strong">Building in the open</span><span class="t">Follow the work</span>
+            <span class="eo-mono eo-text-strong">Projects</span><span class="t">Follow the work</span>
           </a>
         </div>
       </section>
