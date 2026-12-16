@@ -47,7 +47,7 @@ const decisionId = computed(() => `${fm.value.kind}-${String(fm.value.number).pa
     <!-- Project -->
     <PageHero
       v-else-if="type === 'project'"
-      :back="{ text: 'Building in the open', link: '/open/' }"
+      :back="{ text: 'Projects', link: '/open/' }"
       :eyebrow="fm.eyebrow"
       :title="fm.title"
       :lede="fm.lede"
@@ -74,7 +74,7 @@ const decisionId = computed(() => `${fm.value.kind}-${String(fm.value.number).pa
     <!-- Design work -->
     <PageHero
       v-else-if="type === 'design-work'"
-      :back="{ text: 'Designing in the open', link: '/design/' }"
+      :back="{ text: 'Design Studio', link: '/design/' }"
       :eyebrow="fm.eyebrow ?? fm.type"
       :title="fm.title"
       :lede="fm.lede"
@@ -85,7 +85,7 @@ const decisionId = computed(() => `${fm.value.kind}-${String(fm.value.number).pa
     <!-- Component or interaction pattern -->
     <PageHero
       v-else-if="type === 'design-component'"
-      :back="{ text: 'Designing in the open', link: '/design/' }"
+      :back="{ text: 'Design Studio', link: '/design/' }"
       :eyebrow="`${fm.kind} · ${fm.status}`"
       :title="fm.title"
       :lede="fm.lede"

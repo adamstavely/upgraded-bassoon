@@ -44,6 +44,7 @@ import LearnIndex from './layouts/LearnIndex.vue'
 import BlogIndex from './layouts/BlogIndex.vue'
 import OpenIndex from './layouts/OpenIndex.vue'
 import DesignIndex from './layouts/DesignIndex.vue'
+import AgileIndex from './layouts/AgileIndex.vue'
 
 export default {
   extends: DefaultTheme,
@@ -60,5 +61,6 @@ export default {
     app.component('blog-index', BlogIndex)
     app.component('open-index', OpenIndex)
     app.component('design-index', DesignIndex)
+    app.component('agile-index', AgileIndex)
   }
 } satisfies Theme
