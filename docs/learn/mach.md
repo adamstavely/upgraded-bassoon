@@ -53,4 +53,4 @@ MACH1 is the org-wide move to this architecture. It has four pillars.
 3. **Streamline the Portfolio**
 4. **Scale the Intelligence**
 
-[Follow MACH1 in the open →](/open/mach1)
+[Follow MACH1 in the open →](/open/mach1) · [See the architecture, layer by layer →](/open/mach1/architecture/)

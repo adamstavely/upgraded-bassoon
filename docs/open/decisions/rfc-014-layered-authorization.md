@@ -8,7 +8,7 @@ commentsClose: 2027-01-09
 author: "[Name]"
 deciders: "Architecture review board"
 project: mach1
-related: ["ADR-009 · MCP gateway"]
+related: ["ADR-009 · MCP gateway", { title: "Gateway and Identity flow", link: "/open/mach1/architecture/flows/gateway-and-identity" }]
 comments:   # sample content, replace with real comments from the comment service
   - { author: "[Name], Platform team", when: "2 days ago", body: "How will policy bundles be versioned and rolled back? I’d like that spelled out before we accept." }
   - { author: "[Name], SRE", when: "1 day ago", body: "Supportive. Please add the latency budget for the policy decision call in the consequences." }

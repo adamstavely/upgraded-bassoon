@@ -150,7 +150,7 @@ Focus: every interactive element shows a 2px `tier-80-text` outline with 2px off
 
 ## 7. Illustrations
 
-All illustrations are isometric blueprints, exported as standalone SVG in `public/illustrations/dark/` and `public/illustrations/light/`. `public/illustrations/manifest.json` lists each file with its size and alt text. 44 illustrations, 88 files.
+All illustrations are isometric blueprints, exported as standalone SVG in `public/illustrations/dark/` and `public/illustrations/light/`. `public/illustrations/manifest.json` lists each file with its size and alt text. 45 illustrations, 90 files.
 
 ### Projection
 
@@ -179,6 +179,7 @@ A point `(x, y, z)` in world units maps to screen `((x - y) * s * 0.866, (x + y)
 | `concept-mission-engineering`, `concept-80-15-5`, `concept-superapps`, `concept-mach`, `concept-deep-modules`, `concept-toolcraft` | One glyph per concept | Concept tiles, concept heroes |
 | `tier-80-superapps`, `tier-15-workbench`, `tier-5-edge` | One glyph per tier | 80/15/5 tier cards |
 | `project-mach1`, `project-stratos`, `project-mission-control` | One glyph per project | Building in the open, project pages |
+| `project-mach1-architecture` | Five layers stacked above the foundation: screens, gates, the violet SI layer, blue platforms | MACH1 architecture hub, hero (animated) |
 | `superapp-before`, `superapp-after` | Separate apps versus one shell | SuperApps |
 | `superapp-anatomy` | Exploded SuperApp layers | SuperApps, post |
 | `toolcraft-layers`, `toolcraft-tool` | What SI builds on, and the result | Toolcraft |

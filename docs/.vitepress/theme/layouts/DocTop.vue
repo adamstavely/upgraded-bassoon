@@ -7,6 +7,8 @@ import PageHero from '../components/PageHero.vue'
 import IsoFigure from '../components/IsoFigure.vue'
 import { formatDay, isoDate } from '../composables/format'
 import { projectName } from '../composables/meta'
+import Mach1Figure from '../mach1/Mach1Figure.vue'
+import Mach1ScenarioFigure from '../mach1/Mach1ScenarioFigure.vue'
 
 const { frontmatter: fm, page } = useData()
 const type = computed(() => fm.value.pageType as string)
@@ -60,6 +62,14 @@ const decisionId = computed(() => `${fm.value.kind}-${String(fm.value.number).pa
       :title="fm.title"
       :lede="fm.lede"
     />
+
+    <!-- MACH1 architecture: hero, then the page's diagram at full width -->
+    <template v-else-if="type === 'architecture'">
+      <PageHero :back="fm.back" :eyebrow="fm.eyebrow" :title="fm.title" :lede="fm.lede" :illustration="fm.illustration" />
+      <Mach1ScenarioFigure v-if="fm.figure === 'scenario'" />
+      <Mach1Figure v-else-if="fm.flow" kind="flow" :slug="fm.flow" />
+      <Mach1Figure v-else-if="fm.figure" :kind="fm.figure" />
+    </template>
 
     <!-- Design work -->
     <PageHero
