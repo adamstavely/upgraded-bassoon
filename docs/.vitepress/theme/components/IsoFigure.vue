@@ -3,11 +3,11 @@
 // CSS shows the one matching the theme, so there is no flash or hydration mismatch.
 import { computed } from 'vue'
 import { withBase } from 'vitepress'
-import manifest from '../../../public/illustrations/manifest.json'
+import { data } from '../data/illustrations.data'
 
 // framed defaults to undefined (not false) so a caption alone turns the frame on.
 const props = withDefaults(defineProps<{ name: string; caption?: string; decorative?: boolean; framed?: boolean; eager?: boolean }>(), { framed: undefined })
-const item = computed(() => (manifest as any[]).find((m) => m.name === props.name))
+const item = computed(() => data.manifest.find((m) => m.name === props.name))
 const alt = computed(() => (props.decorative ? '' : item.value?.alt ?? ''))
 const src = (mode: 'dark' | 'light') => withBase(`/illustrations/${mode}/${props.name}.svg`)
 </script>

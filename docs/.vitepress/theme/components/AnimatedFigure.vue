@@ -1,8 +1,7 @@
 <script lang="ts">
-const files = import.meta.glob('../../../public/illustrations/*/*-animated.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
-const key = (mode: 'dark' | 'light', name: string) => `../../../public/illustrations/${mode}/${name}-animated.svg`
+import { data } from '../data/illustrations.data'
 /** True when the generator wrote an animated variant (it is listed in tools/illustrations/animation.json). */
-export const hasAnimated = (name?: string) => !!name && key('dark', name) in files
+export const hasAnimated = (name?: string) => !!name && !!data.animated[name]?.dark
 </script>
 
 <script setup lang="ts">
@@ -11,7 +10,7 @@ export const hasAnimated = (name?: string) => !!name && key('dark', name) in fil
 // Pieces are grouped by build step in the generator (tools/illustrations, export_animated);
 // the animation lives in styles/base.css and is off under prefers-reduced-motion.
 const props = defineProps<{ name: string }>()
-const svg = (mode: 'dark' | 'light') => files[key(mode, props.name)] ?? ''
+const svg = (mode: 'dark' | 'light') => data.animated[props.name]?.[mode] ?? ''
 </script>
 
 <template>
